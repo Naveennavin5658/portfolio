@@ -2,7 +2,7 @@
  * PORTFOLIO APPLICATION LOGIC
  * Sai Naveen Srikaram | Full-Stack Developer @ Ford Motor Company
  * Mentorship: https://www.revquix.com/u/sai_naveen
- * Direction: ML engineering roles utilizing AI agents.
+ * Direction: Cloud, DevOps, and Site Reliability Engineering roles.
  */
 
 const PORTFOLIO_DATA = {
@@ -10,14 +10,13 @@ const PORTFOLIO_DATA = {
     name: "Sai Naveen Srikaram",
     role: "Full-Stack Developer @ Ford Motor Company",
     location: "Tanuku, Andhra Pradesh",
-    headline: "Senior Full-Stack Engineer at Ford - Building Systems || Exploring ML & AI.",
-    subhead: "I’m a full-stack engineer with 4 years of experience building and shipping production software with Python, Flask, NestJS, MongoDB, and Redis. I enjoy understanding how things work beneath the surface, which has led me from building backend systems to exploring machine learning, the mathematics behind it, and practical agentic AI workflows.",
-    story: "I started out quiet and struggling with basic API routes. Over 4 years at Ford, I grew into designing and shipping production services end-to-end. Now I'm focusing on the math behind machine learning, linear algebra, and building agentic AI workflows.",
+    headline: "Founder of Geeky Monks Solutions, building practical digital solutions.",
+    subhead: "I founded Geeky Monks Solutions to make useful digital solutions accessible to businesses and individuals. I bring four years of production software experience at Ford, independent technical experimentation, and a focus on solving everyday problems.",
     metrics: [
       { number: "4 Years", label: "Full-Stack at Ford" },
-      { number: "RevQuix Mentor", label: "Verified 1-on-1 Guidance" },
-      { number: "Math of ML", label: "Discrete Mathematics, Probability & Statistics, Calculus" },
-      { number: "ML + Agents", label: "Target Engineering Role" }
+      { number: "Founder", label: "Geeky Monks Solutions" },
+      { number: "RevQuix", label: "Verified 1-on-1 Mentor" },
+      { number: "Infrastructure", label: "Cloud, DevOps & SRE" }
     ]
   },
 
@@ -41,10 +40,10 @@ const PORTFOLIO_DATA = {
       tags: ["MongoDB", "PostgreSQL", "Audit Logs"]
     },
     {
-      category: "Mathematics of ML & Agentic AI",
-      icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10H12V2z"/><path d="M12 12L2.5 7.5"/><path d="M12 12v10"/></svg>',
-      description: "I practice linear algebra, matrix operations, and build agentic workflows with LangChain and LangGraph to transition into ML engineering roles utilizing AI agents.",
-      tags: ["Linear Algebra", "Matrices", "LangGraph", "ML + Agents"]
+      category: "Cloud, DevOps & SRE",
+      icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 16.2A4.5 4.5 0 0 0 18 7.5a6 6 0 0 0-11.7 1.8A3.5 3.5 0 0 0 7 16.2z"/><path d="M8 20h8M10 17v3m4-3v3"/></svg>',
+      description: "I'm building on backend engineering experience to deepen my practice in cloud infrastructure, deployment automation, observability, and service reliability.",
+      tags: ["Cloud Fundamentals", "CI/CD", "Observability", "SRE"]
     }
   ],
 
@@ -127,14 +126,14 @@ const PORTFOLIO_DATA = {
       description: "I spend time designing Redis caching structures, Celery task queues, and Pub/Sub pipelines for async background processing."
     },
     {
-      name: "Mathematics behind ML",
+      name: "Cloud Infrastructure",
       icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>',
-      description: "I practice linear algebra, matrix operations, calculus, and mathematical fundamentals to sharpen my understanding of what happens under the hood of ML algorithms."
+      description: "I'm developing a stronger foundation in cloud architecture, service deployment, containerization, and infrastructure automation."
     },
     {
-      name: "Agentic AI & ML Roles",
-      icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10H12V2z"/><path d="M12 12L2.5 7.5"/><path d="M12 12v10"/></svg>',
-      description: "I'm studying LangChain, LangGraph, vector datastores, and agent orchestration patterns to build autonomous agentic workflows for ML engineering roles."
+      name: "DevOps & Site Reliability",
+      icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4.5 6v5c0 5 3.2 8.3 7.5 10 4.3-1.7 7.5-5 7.5-10V6z"/><path d="m9 12 2 2 4-4"/></svg>',
+      description: "I'm exploring CI/CD, observability, incident response, capacity planning, and reliability practices for dependable production services."
     }
   ],
 
@@ -142,7 +141,7 @@ const PORTFOLIO_DATA = {
     title: "1-on-1 Mentorship on RevQuix",
     revquixUrl: "https://www.revquix.com/u/sai_naveen",
     body: "Having gone from struggling with basic API routes to shipping production microservices at Ford, I actively mentor engineers 1-on-1 on RevQuix. I help developers master atomic concurrency, API design, caching, system design, and taking full feature ownership.",
-    tags: ["RevQuix Verified Mentor", "Atomic Concurrency", "API Design", "ML + AI Agents"]
+    tags: ["RevQuix Verified Mentor", "Atomic Concurrency", "API Design", "Cloud, DevOps & SRE"]
   },
 
   gallery: [
@@ -180,12 +179,12 @@ const PORTFOLIO_DATA = {
 
   futureProjects: [
     {
-      title: "Agentic ML Log & System Debugger",
-      description: "I'm building an experimental tool using LangGraph and vector stores to parse microservice logs, locate memory bottlenecks, and suggest clean fixes."
+      title: "Containerized Service Delivery",
+      description: "I'm practicing repeatable backend deployments with container builds, CI/CD workflows, environment configuration, and cloud hosting."
     },
     {
-      title: "Fundamental ML Algorithms from Scratch",
-      description: "I'm writing Python and NumPy implementations of fundamental ML algorithms to deepen my mathematical grasp of linear algebra and matrix optimization."
+      title: "Observability & Reliability Practice",
+      description: "I'm exploring metrics, logs, health checks, alerting, and failure scenarios to learn how to operate services and troubleshoot incidents."
     }
   ],
 
@@ -241,11 +240,9 @@ function renderHero() {
   var h = PORTFOLIO_DATA.hero;
   var headlineEl = document.getElementById('heroHeadline');
   var subheadEl = document.getElementById('heroSubhead');
-  var storyEl = document.getElementById('heroStory');
   var statsEl = document.getElementById('heroStats');
   if (headlineEl) headlineEl.textContent = h.headline;
   if (subheadEl) subheadEl.textContent = h.subhead;
-  if (storyEl) storyEl.textContent = '"' + h.story + '"';
   if (statsEl) {
     statsEl.innerHTML = h.metrics.map(function (m) {
       return '<div class="stat-item"><span class="stat-number">' + m.number + '</span><span class="stat-label">' + m.label + '</span></div>';

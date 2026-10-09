@@ -314,64 +314,107 @@ h1, h2, h3, h4, .font-display {
 
 /* Hero Section */
 .hero-section {
-  padding: 5rem 0 3.5rem;
+  padding: 4rem 0 2.5rem;
   border-bottom: 1px solid var(--border-light);
 }
 
-.hero-grid {
+.founder-hero-layout {
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  gap: 3.5rem;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 3rem;
   align-items: center;
+}
+
+.founder-hero-copy {
+  min-width: 0;
 }
 
 .hero-meta {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 0.75rem;
   margin-bottom: 1.25rem;
 }
 
 .hero-headline {
-  font-size: 3.2rem;
+  font-size: 3rem;
   line-height: 1.08;
-  margin-bottom: 1.25rem;
+  margin-bottom: 1rem;
   letter-spacing: -0.03em;
 }
 
 .hero-subhead {
-  font-size: 1.15rem;
+  font-size: 1.05rem;
   color: var(--text-secondary);
   line-height: 1.6;
-  margin-bottom: 2rem;
+  margin-bottom: 1.5rem;
   max-width: 620px;
 }
 
-.career-story-card {
+.founder-venture-panel {
+  min-width: 0;
+  padding: 1.75rem;
   background: var(--bg-surface);
   border: 1px solid var(--border-light);
   border-left: 3px solid var(--accent-terracotta);
-  padding: 1.25rem 1.5rem;
   border-radius: var(--radius-md);
-  margin-bottom: 2.25rem;
-  box-shadow: var(--shadow-sm);
+  box-shadow: var(--shadow-md);
 }
 
-.story-header {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--accent-terracotta);
-  font-weight: 700;
-  margin-bottom: 0.4rem;
+.founder-brandline {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
 }
 
-.story-quote {
+.founder-brand-image {
+  width: 76px;
+  height: 76px;
+  flex: 0 0 76px;
+  object-fit: contain;
+  background: var(--bg-surface-elevated);
+  border-radius: var(--radius-sm);
+}
+
+.founder-brandline .section-eyebrow {
+  margin-bottom: 0.25rem;
+}
+
+.founder-brandline h2 {
+  font-size: 1.35rem;
+}
+
+.founder-panel-intro {
+  margin-bottom: 0.5rem;
+  color: var(--text-secondary);
   font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.venture-service-list {
+  list-style: none;
+}
+
+.venture-service-list li {
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--border-light);
   color: var(--text-primary);
-  font-style: italic;
-  line-height: 1.5;
+  font-size: 0.9rem;
+}
+
+.venture-service-list li:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.venture-service-list li::before {
+  content: "+";
+  margin-right: 0.65rem;
+  color: var(--accent-terracotta);
+  font-family: var(--font-mono);
+  font-weight: 700;
 }
 
 .hero-actions {
@@ -382,12 +425,31 @@ h1, h2, h3, h4, .font-display {
 }
 
 /* Hero Stats Card */
-.hero-stats-card {
-  background: var(--bg-surface);
-  border: 1px solid var(--border-light);
-  border-radius: var(--radius-lg);
-  padding: 1.75rem;
-  box-shadow: var(--shadow-md);
+.founder-hero-footer {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-light);
+}
+
+.founder-hero-footer .section-eyebrow {
+  margin: 0;
+}
+
+.founder-hero-footer .stats-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.founder-hero-footer .stat-number {
+  font-size: 1.2rem;
+}
+
+.founder-hero-footer .stat-label {
+  font-size: 0.72rem;
 }
 
 .stats-grid {
@@ -768,14 +830,39 @@ h1, h2, h3, h4, .font-display {
 
 /* Responsive Rules */
 @media (max-width: 900px) {
-  .hero-grid {
+  .founder-hero-layout {
     grid-template-columns: 1fr;
     gap: 2rem;
+  }
+  .founder-hero-footer {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
   }
   .hero-headline {
     font-size: 2.4rem;
   }
   .nav-links {
     display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero-section {
+    padding: 2.75rem 0 2rem;
+  }
+  .founder-hero-footer .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 1.25rem;
+  }
+  .founder-venture-panel {
+    padding: 1.25rem;
+  }
+  .founder-brand-image {
+    width: 60px;
+    height: 60px;
+    flex-basis: 60px;
+  }
+  .founder-brandline h2 {
+    font-size: 1.15rem;
   }
 }
