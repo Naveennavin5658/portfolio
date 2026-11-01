@@ -828,6 +828,43 @@ h1, h2, h3, h4, .font-display {
   border-color: var(--border-strong);
 }
 
+.visitor-register {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-light);
+}
+
+.visitor-register[hidden] {
+  display: none;
+}
+
+.visitor-register-label,
+.visitor-register p {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+}
+
+.visitor-register-label {
+  color: var(--accent-terracotta);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.visitor-register p {
+  color: var(--text-secondary);
+}
+
+.visitor-register strong {
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
 /* Responsive Rules */
 @media (max-width: 900px) {
   .founder-hero-layout {
