@@ -1,6 +1,6 @@
 /**
  * PORTFOLIO APPLICATION LOGIC
- * Sai Naveen Srikaram | Full-Stack Developer @ Ford Motor Company
+ * Sai Naveen Srikaram | Backend Developer @ Ford Motor Company
  * Mentorship: https://www.revquix.com/u/sai_naveen
  * Direction: Cloud, DevOps, and Site Reliability Engineering roles.
  */
@@ -8,58 +8,160 @@
 const PORTFOLIO_DATA = {
   hero: {
     name: "Sai Naveen Srikaram",
-    role: "Full-Stack Developer @ Ford Motor Company",
+    role: "Backend Developer @ Ford Motor Company",
     location: "Tanuku, Andhra Pradesh",
-    headline: "Founder of Geeky Monks Solutions, building practical digital solutions.",
-    subhead: "I founded Geeky Monks Solutions to make useful digital solutions accessible to businesses and individuals. I bring four years of production software experience at Ford, independent technical experimentation, and a focus on solving everyday problems.",
+    headline: "Backend engineer building deeper expertise in AWS, infrastructure as code, and reliable systems.",
+    subhead: "After four years building production software, I’m focusing on cloud infrastructure and service delivery. AWS is my strength; Terraform and Docker are core tools in my workflow, and I’m currently learning Kubernetes. I also founded Geeky Monks Solutions to build useful digital products.",
     metrics: [
-      { number: "4 Years", label: "Full-Stack at Ford" },
-      { number: "Founder", label: "Geeky Monks Solutions" },
-      { number: "RevQuix", label: "Verified 1-on-1 Mentor" },
-      { number: "Infrastructure", label: "Cloud, DevOps & SRE" }
+      { number: "4 Years", label: "Backend at Ford" },
+      { number: "AWS", label: "Production Experience" },
+      { number: "Terraform", label: "Infrastructure as Code" },
+      { number: "Docker", label: "Container Delivery" }
     ]
   },
 
   expertise: [
     {
-      category: "Backend & Service Architecture",
+      category: "Backend & Distributed Systems",
       icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>',
-      description: "I design multi-service backends in Flask and NestJS. I focus on atomic database operations so concurrent requests never run into race conditions.",
-      tags: ["Python", "Flask", "NestJS"]
+      description: "Build Flask and NestJS services around clear API boundaries. Use guarded MongoDB updates for concurrent writes, Redis for hot reads, and Celery workers with Pub/Sub to move slow tasks off request paths.",
+      tags: ["Flask", "NestJS", "MongoDB Atomic Updates", "Redis", "Celery", "Pub/Sub"]
     },
     {
-      category: "Caching & Async Queues",
+      category: "AWS Cloud & Observability",
       icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>',
-      description: "I use Redis for caching to keep primary database loads low, and set up Celery background workers and Pub/Sub channels for async job processing.",
-      tags: ["Redis", "Celery", "Pub/Sub"]
+      description: "Production AWS work across compute (EC2), object storage (S3), serverless APIs (Lambda and API Gateway), access control (IAM), networking (VPC), relational data (RDS), and monitoring (CloudWatch). Use Dynatrace to inspect service health, request traces, dependencies, and performance signals during production investigations.",
+      tags: ["EC2", "S3", "Lambda + API Gateway", "IAM", "VPC", "RDS", "CloudWatch", "Dynatrace"]
     },
     {
-      category: "Databases & Audit Logs",
+      category: "Terraform & Infrastructure as Code",
       icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>',
-      description: "I work with MongoDB for application state, time-series data, and audit logs to track system changes cleanly over time.",
-      tags: ["MongoDB", "PostgreSQL", "Audit Logs"]
+      description: "Define reusable cloud infrastructure with Terraform modules and variables. Review plan output before applying changes, separate environment configuration, and keep provisioning repeatable through versioned code.",
+      tags: ["Terraform Modules", "Variables", "Plan / Apply", "Environment Configuration"]
     },
     {
-      category: "Cloud, DevOps & SRE",
+      category: "Containers & Platforms",
       icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 16.2A4.5 4.5 0 0 0 18 7.5a6 6 0 0 0-11.7 1.8A3.5 3.5 0 0 0 7 16.2z"/><path d="M8 20h8M10 17v3m4-3v3"/></svg>',
-      description: "I'm building on backend engineering experience to deepen my practice in cloud infrastructure, deployment automation, observability, and service reliability.",
-      tags: ["Cloud Fundamentals", "CI/CD", "Observability", "SRE"]
+      description: "Build and run consistent container images with Docker; coordinate local multi-service stacks with Compose and work with OpenShift for managed container platforms. Kubernetes is an active learning area.",
+      tags: ["Docker Images", "Compose", "OpenShift", "Kubernetes · Learning"]
+    }
+  ],
+
+  skillCategories: [
+    {
+      name: "Cloud & Platforms",
+      skills: [
+        { name: "AWS", logo: "amazonwebservices/amazonwebservices-original.svg", status: "Production", details: "EC2, S3, Lambda, API Gateway, IAM, VPC, RDS, and CloudWatch." },
+        { name: "GCP", logo: "googlecloud/googlecloud-original.svg", status: "Upskilling", details: "Building familiarity with Google Cloud services and platform concepts." },
+        { name: "Vercel", logo: "vercel/vercel-original.svg", details: "Deploying web applications and serverless functions." },
+        { name: "Cloudflare Pages", logo: "cloudflare/cloudflare-original.svg", details: "Hosting static sites and frontend applications." }
+      ]
+    },
+    {
+      name: "DevOps & Delivery",
+      skills: [
+        { name: "Terraform", logo: "terraform/terraform-original.svg", status: "Core strength", details: "Defining repeatable cloud infrastructure as code." },
+        { name: "Docker", logo: "docker/docker-original.svg", status: "Core strength", details: "Packaging and running applications in containers." },
+        { name: "Docker Compose", logo: "docker/docker-original.svg", details: "Running multi-service application environments." },
+        { name: "GitHub Actions", logo: "githubactions/githubactions-original.svg", details: "Automating repository-based build and delivery workflows." },
+        { name: "Maven", logo: "maven/maven-original.svg", details: "Managing Java builds, dependencies, and project lifecycles." },
+        { name: "OpenShift", logo: "https://cdn.simpleicons.org/redhatopenshift", details: "Working with Red Hat's Kubernetes-based container application platform." },
+        { name: "Kubernetes", logo: "kubernetes/kubernetes-plain.svg", status: "Learning", details: "Learning container orchestration and workload deployment." },
+        { name: "CI/CD", logo: "githubactions/githubactions-original.svg", details: "Automating integration, testing, and delivery." }
+      ]
+    },
+    {
+      name: "Backend & APIs",
+      skills: [
+        { name: "Python", logo: "python/python-original.svg", details: "Building backend services and application logic." },
+        { name: "FastAPI", logo: "fastapi/fastapi-original.svg", details: "Building APIs with Python and FastAPI." },
+        { name: "Flask", logo: "flask/flask-original.svg", details: "Building lightweight Python APIs and services." },
+        { name: "Django", logo: "django/django-plain.svg", details: "Building web applications with Django." },
+        { name: "NestJS", logo: "nestjs/nestjs-original.svg", details: "Structuring server-side applications with NestJS." },
+        { name: "Node.js", logo: "nodejs/nodejs-original.svg", details: "Running JavaScript on the server." },
+        { name: "API Design", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg", details: "Designing clear, consistent service interfaces." },
+        { name: "System Design", logo: "https://api.iconify.design/lucide/network.svg", details: "Reasoning about components, boundaries, and trade-offs." }
+      ]
+    },
+    {
+      name: "Data & Messaging",
+      skills: [
+        { name: "MongoDB", logo: "mongodb/mongodb-original.svg", details: "Document storage and atomic data operations." },
+        { name: "PostgreSQL", logo: "postgresql/postgresql-original.svg", details: "Relational data modeling and SQL queries." },
+        { name: "Redis", logo: "redis/redis-original.svg", details: "Caching, queues, and publish-subscribe messaging." },
+        { name: "Celery", logo: "https://cdn.simpleicons.org/celery", details: "Processing asynchronous tasks in the background." },
+        { name: "Pub/Sub", logo: "redis/redis-original.svg", details: "Sending event messages between services." },
+        { name: "Audit Logging", logo: "https://api.iconify.design/lucide/notebook-pen.svg", details: "Recording important data and operational changes." },
+        { name: "Atomic Concurrency", logo: "mongodb/mongodb-original.svg", details: "Protecting shared state with atomic database updates." }
+      ]
+    },
+    {
+      name: "Frontend",
+      skills: [
+        { name: "React", logo: "react/react-original.svg", details: "Building component-based application interfaces." },
+        { name: "JavaScript", logo: "javascript/javascript-original.svg", details: "Adding behavior and interaction to web applications." },
+        { name: "HTML5", logo: "html5/html5-original.svg", details: "Structuring accessible web content." },
+        { name: "CSS3", logo: "css3/css3-original.svg", details: "Styling responsive layouts and interfaces." }
+      ]
+    },
+    {
+      name: "Reliability & Operations",
+      skills: [
+        { name: "Observability", logo: "https://api.iconify.design/lucide/activity.svg", details: "Using signals to understand service health and behavior." },
+        { name: "Dynatrace", logo: "dynatrace/dynatrace-original.svg", details: "Inspecting traces, service health, dependencies, and performance signals." },
+        { name: "Reliability Engineering", logo: "https://api.iconify.design/lucide/shield-check.svg", details: "Designing services for resilience and dependable operation." },
+        { name: "Health Checks", logo: "https://api.iconify.design/lucide/heart-pulse.svg", details: "Detecting unhealthy services and dependencies." },
+        { name: "Caching", logo: "redis/redis-original.svg", details: "Reducing repeated work and backend load." },
+        { name: "Async Queues", logo: "https://cdn.simpleicons.org/celery", details: "Moving longer-running work out of request paths." },
+        { name: "Incident Response", logo: "https://api.iconify.design/lucide/siren.svg", details: "Investigating service impact and coordinating recovery." }
+      ]
     }
   ],
 
   projects: [
     {
+      id: "ford-production-systems",
+      title: "Production Cloud & Backend Engineering",
+      subtitle: "Anonymized production experience at Ford",
+      resumeLine: "Orchestrated an AWS-to-GCP migration for three internal tools with zero downtime and zero data loss; engineered Flask APIs for 2,000+ users and reduced timeouts by 30% through MongoDB optimization.",
+      category: "Production Experience · Anonymized",
+      badge: "Ford · Details Generalized",
+      comingSoon: false,
+      stack: ["AWS", "GCP", "Flask", "MongoDB", "IAM", "Dynatrace", "42Crunch"],
+      metrics: { migration: "3 Internal Tools", downtime: "Zero", dataLoss: "Zero", apiUsers: "2,000+", timeouts: "30% Fewer" },
+      problem: "Three internal back-office tools needed to move from AWS to GCP while preserving availability and data integrity. Separately, production APIs needed to handle growing usage, reduce timeouts, and strengthen inter-service authentication and API security.",
+      architectureTitle: "Production Work Summary",
+      architectureDiagram: `[ 3 internal tools ]
+       AWS  --->  GCP
+     zero downtime · zero data loss
+
+[ Flask REST APIs ] ---> [ MongoDB ]
+   2,000+ users · 30% fewer timeouts
+
+[ 6 services ] ---> [ dynamically generated IAM tokens ]
+[ 50+ APIs ] ---> [ 42Crunch security checks ]
+[ Owned services ] ---> [ 99%+ uptime ]`,
+      solution: "I coordinated cross-team planning and orchestration for the AWS-to-GCP migration of three internal back-office tools, completing it with zero downtime and no data loss. In related production work, I engineered Flask APIs serving more than 2,000 users and reduced API timeouts by 30% through MongoDB optimization. I also replaced hard-coded inter-service API keys with dynamically generated IAM tokens for six services and secured more than 50 APIs to enterprise standards with 42Crunch. Internal system names and implementation details are intentionally omitted.",
+      outcomes: [
+        "Migrated three internal back-office tools from AWS to GCP with zero downtime and zero data loss.",
+        "Reduced API timeouts by 30% through MongoDB optimization for Flask APIs serving 2,000+ users.",
+        "Replaced hard-coded API keys with dynamically generated IAM tokens across six services.",
+        "Secured 50+ APIs with 42Crunch and maintained 99%+ uptime for owned services.",
+        "Production details are generalized to respect employer confidentiality."
+      ]
+    },
+    {
       id: "surgelink",
       title: "SurgeLink",
-      subtitle: "Multi-service hospital capacity coordination system",
-      resumeLine: "I built a multi-service hospital capacity coordination platform handling concurrent bed reservations with atomic allocation, Redis caching, and async job processing.",
-      category: "Flagship Project",
-      badge: "Flagship Build",
+      subtitle: "Hospital capacity coordination prototype",
+      resumeLine: "Designed and built a Docker Compose multi-service prototype for hospital capacity coordination, with guarded concurrent reservations, Redis caching, and asynchronous notifications.",
+      category: "Independent Prototype · Distributed Systems",
+      badge: "Independent Prototype",
       comingSoon: false,
       bannerImage: "assets/surgelink_banner.png",
       liveLink: "https://surge-link-swart.vercel.app/login",
       stack: ["Flask", "Celery", "Redis", "MongoDB", "ReactJS", "Docker Compose"],
-      metrics: { architecture: "3 Microservices", concurrency: "Atomic Guard", caching: "Redis Layer", deployment: "Live on Vercel" },
+      metrics: { architecture: "3 Services", concurrency: "Atomic Guard", caching: "Redis Layer", status: "Prototype on Vercel" },
       problem: "During surges (flu season, mass casualty events, flooding), hospitals have no shared view of available ICU, oxygen, or general beds. Ambulance dispatchers have to call hospitals one by one. The core technical challenge is ensuring two clinicians at different hospitals can never claim the last available bed at the same time.",
       architectureDiagram: `[ ReactJS Frontend ]
         |
@@ -91,57 +193,83 @@ const PORTFOLIO_DATA = {
       outcomes: [
         "Prevents race conditions using database-level atomic guards under concurrent requests.",
         "Reduces database reads by 85% via Redis capacity caching.",
-        "Wired together with Docker Compose across microservices, brokers, and React frontend.",
-        "Live App: https://surge-link-swart.vercel.app/login"
+        "Wired together with Docker Compose across the services, broker, and React frontend.",
+        "Prototype uses sample data and does not report live hospital availability."
       ]
     },
     {
-      id: "fleet-event-streamer",
-      title: "Static Website for a School",
-      subtitle: "A 360 degree snapshot of the school, its history, and its achievements.",
-      resumeLine: "Built out of gratitude to my school, a simple monolith application with dynamic lambda triggers.",
-      category: "Basic Web Build",
-      badge: "Basic Web Build",
+      id: "sfs-school-site",
+      title: "SFS School Website",
+      subtitle: "A school website bringing information, galleries, results, and alumni updates together.",
+      resumeLine: "Built a React website for my school, using AWS Lambda for dynamic triggers and Docker in the application workflow.",
+      category: "Community Build · Education",
+      badge: "Community Project",
       comingSoon: false,
       bannerImage: "assets/image.png",
       liveLink: "https://sfsschooltanuku.com/",
       stack: ["React", "AWS Lambda", "Docker"],
-      metrics: {},
-      problem: "Yet to be documented.",
-      architectureDiagram: "Coming soon",
-      solution: "Coming soon",
-      outcomes: []
-    },
-  ],
+      metrics: { frontend: "React", compute: "AWS Lambda", containers: "Docker" },
+      problem: "School information, achievements, galleries, results, and alumni updates needed a clear digital home for students, families, alumni, and the wider community.",
+      architectureDiagram: `[ School community ]
+          |
+          v
+        [ React website ]
+          |
+          v
+     [ AWS Lambda dynamic triggers ]
 
-  interests: [
-    {
-      name: "Concurrency & Atomic Operations",
-      icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>',
-      description: "I focus on atomic state updates, decrement-with-guard locks, and handling concurrent requests safely at the database layer."
+    Docker is used in the application workflow.`,
+      solution: "I built a React-based school website that brings key school information and updates into one place. AWS Lambda provides dynamic triggers, and Docker is part of the application workflow. The site is live; this case study focuses on the application and cloud components documented here.",
+      outcomes: [
+        "Created a public digital presence for school information, galleries, results, and alumni updates.",
+        "Used AWS Lambda for dynamic triggers.",
+        "Live site: https://sfsschooltanuku.com/"
+      ]
     },
     {
-      name: "Caching & Async Queues",
-      icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>',
-      description: "I spend time designing Redis caching structures, Celery task queues, and Pub/Sub pipelines for async background processing."
+      id: "arconeers",
+      title: "Arconeers",
+      subtitle: "Integrated architecture, engineering, and construction services",
+      resumeLine: "A Geeky Monks Solutions collaboration presenting Arconeers as one place to explore AEC services, sectors, and project consultations.",
+      category: "Geeky Monks Collaboration · AEC",
+      badge: "Collaborated Project",
+      comingSoon: false,
+      bannerImage: "https://arconeers.com/airo-assets/images/pages/home/service-architecture",
+      liveLink: "https://arconeers.com/",
+      stack: ["Architecture", "Engineering", "BIM", "Construction"],
+      metrics: { services: "9 Disciplines", sectors: "6 Sectors", booking: "4-Step Appointment" },
+      problem: "Architecture and construction clients can need to coordinate design, engineering, BIM, project management, and site delivery across multiple providers. Arconeers presents these disciplines together and guides prospective clients from service selection toward an appointment.",
+      architectureTitle: "Client Service Journey",
+      architectureDiagram: `[ Explore Arconeers services ]
+                 |
+                 v
+       [ Choose a service area ]
+                 |
+                 v
+        [ Select appointment ]
+                 |
+                 v
+       [ Date, time & details ]
+                 |
+                 v
+       [ Request confirmation ]
+
+Nine service areas · Six building sectors`,
+      solution: "In collaboration with Geeky Monks Solutions, Arconeers brings its public AEC offering into one digital experience. The site presents architectural design, structural engineering, construction management, BIM, project management, Cadastral AI, work order management, interiors, and renovations. Its appointment flow guides visitors through service selection, scheduling, and contact details.",
+      outcomes: [
+        "Presents nine AEC service areas in one place.",
+        "Describes work across residential, commercial, industrial, hospitality, institutional, and infrastructure sectors.",
+        "Provides a multi-step appointment flow for consultation requests.",
+        "Live site: https://arconeers.com/"
+      ]
     },
-    {
-      name: "Cloud Infrastructure",
-      icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>',
-      description: "I'm developing a stronger foundation in cloud architecture, service deployment, containerization, and infrastructure automation."
-    },
-    {
-      name: "DevOps & Site Reliability",
-      icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4.5 6v5c0 5 3.2 8.3 7.5 10 4.3-1.7 7.5-5 7.5-10V6z"/><path d="m9 12 2 2 4-4"/></svg>',
-      description: "I'm exploring CI/CD, observability, incident response, capacity planning, and reliability practices for dependable production services."
-    }
   ],
 
   mentorship: {
     title: "1-on-1 Mentorship on RevQuix",
     revquixUrl: "https://www.revquix.com/u/sai_naveen",
     body: "Having gone from struggling with basic API routes to shipping production microservices at Ford, I actively mentor engineers 1-on-1 on RevQuix. I help developers master atomic concurrency, API design, caching, system design, and taking full feature ownership.",
-    tags: ["RevQuix Verified Mentor", "Atomic Concurrency", "API Design", "Cloud, DevOps & SRE"]
+    tags: ["RevQuix Verified Mentor", "Atomic Concurrency", "API Design", "Backend Systems"]
   },
 
   gallery: [
@@ -179,12 +307,12 @@ const PORTFOLIO_DATA = {
 
   futureProjects: [
     {
-      title: "Containerized Service Delivery",
-      description: "I'm practicing repeatable backend deployments with container builds, CI/CD workflows, environment configuration, and cloud hosting."
+      title: "Terraform AWS Environment",
+      description: "Planned lab: provision a small AWS environment with Terraform, publish its architecture, and include clear setup and teardown instructions."
     },
     {
-      title: "Observability & Reliability Practice",
-      description: "I'm exploring metrics, logs, health checks, alerting, and failure scenarios to learn how to operate services and troubleshoot incidents."
+      title: "Kubernetes Deployment Lab",
+      description: "Learning lab: deploy a Dockerized service to Kubernetes and document Deployments, Services, probes, configuration, and resource limits."
     }
   ],
 
@@ -203,8 +331,8 @@ document.addEventListener('DOMContentLoaded', function () {
   initTheme();
   renderHero();
   renderTechGrid();
+  renderSkillsCarousel();
   renderProjectsGrid();
-  renderInterests();
   renderMentorship();
   renderGallery();
   initRouting();
@@ -284,6 +412,103 @@ function renderTechGrid() {
   }).join('');
 }
 
+/* ===================== SKILL CAROUSEL ===================== */
+function renderSkillsCarousel() {
+  var track = document.getElementById('skillTrack');
+  var playbackButton = document.getElementById('skillPlaybackToggle');
+  if (!track || !playbackButton) return;
+
+  var iconBase = 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/';
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var isPlaying = !reduceMotion;
+  var direction = 1;
+  var skills = PORTFOLIO_DATA.skillCategories.reduce(function (allSkills, category) {
+    return allSkills.concat(category.skills);
+  }, []);
+
+  function setPlayback(playing) {
+    isPlaying = playing;
+    playbackButton.setAttribute('aria-pressed', String(playing));
+    playbackButton.setAttribute('aria-label', playing ? 'Pause skills carousel' : 'Play skills carousel');
+    playbackButton.title = playing ? 'Pause skills carousel' : 'Play skills carousel';
+    playbackButton.innerHTML = playing
+      ? '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>'
+      : '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.8v14.4c0 .8.9 1.3 1.6.9l11-7.2a1.1 1.1 0 0 0 0-1.8l-11-7.2c-.7-.4-1.6.1-1.6.9Z"/></svg>';
+  }
+
+  function scrollSkills(stepDirection) {
+    var firstCard = track.querySelector('.skill-card');
+    if (!firstCard) return stepDirection;
+
+    var gap = parseFloat(window.getComputedStyle(track).columnGap) || 0;
+    var step = firstCard.getBoundingClientRect().width + gap;
+    var maxScroll = track.scrollWidth - track.clientWidth;
+    if (maxScroll <= 1) return stepDirection;
+
+    var nextScroll = track.scrollLeft + stepDirection * step;
+    if (stepDirection > 0 && nextScroll >= maxScroll - 1) {
+      nextScroll = maxScroll;
+      stepDirection = -1;
+    } else if (stepDirection < 0 && nextScroll <= 1) {
+      nextScroll = 0;
+      stepDirection = 1;
+    }
+
+    track.scrollTo({ left: nextScroll, behavior: reduceMotion ? 'auto' : 'smooth' });
+    return stepDirection;
+  }
+
+  function renderSkill(skill) {
+    var isExternalLogo = skill.logo && skill.logo.indexOf('http') === 0;
+    var logoUrl = skill.logo ? (isExternalLogo ? skill.logo : iconBase + skill.logo) : '';
+    var logoHtml = logoUrl
+      ? '<img class="skill-logo-image" src="' + logoUrl + '" alt="" loading="lazy">'
+      : '';
+    var fallback = '<span class="skill-logo-fallback" aria-hidden="true"' + (logoUrl ? ' hidden' : '') + '>'
+      + (skill.mark || skill.name.slice(0, 2).toUpperCase()) + '</span>';
+    var statusHtml = skill.status
+      ? '<span class="skill-status">' + skill.status + '</span>'
+      : '<span class="skill-status-placeholder" aria-hidden="true"></span>';
+    var detailsHtml = skill.details
+      ? '<p class="skill-details">' + skill.details + '</p>'
+      : '';
+
+    return '<article class="skill-card" role="listitem">'
+      + '<div class="skill-logo">' + logoHtml + fallback + '</div>'
+      + '<h3 class="skill-name">' + skill.name + '</h3>'
+      + statusHtml
+      + detailsHtml
+      + '</article>';
+  }
+
+  function advanceSkills() {
+    if (!isPlaying || track.matches(':hover') || track.matches(':focus-within')) return;
+    direction = scrollSkills(direction);
+  }
+
+  track.innerHTML = skills.map(renderSkill).join('');
+  track.addEventListener('keydown', function (event) {
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      direction = event.key === 'ArrowRight' ? 1 : -1;
+      direction = scrollSkills(direction);
+    }
+  });
+  track.addEventListener('error', function (event) {
+    var image = event.target;
+    if (image.matches('.skill-logo-image')) {
+      image.hidden = true;
+      image.nextElementSibling.hidden = false;
+    }
+  }, true);
+  playbackButton.addEventListener('click', function () {
+    setPlayback(!isPlaying);
+  });
+
+  setPlayback(isPlaying);
+  window.setInterval(advanceSkills, 2400);
+}
+
 /* ===================== PROJECTS GRID ===================== */
 function renderProjectsGrid() {
   var container = document.getElementById('projectsGridContainer');
@@ -324,18 +549,6 @@ function renderProjectsGrid() {
       + '<span class="case-study-link">Case Study <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>'
       + '</div>'
       + '</div>'
-      + '</div>';
-  }).join('');
-}
-
-/* ===================== INTERESTS ===================== */
-function renderInterests() {
-  var container = document.getElementById('hobbiesContainer');
-  if (!container) return;
-  container.innerHTML = PORTFOLIO_DATA.interests.map(function (h) {
-    return '<div class="tech-card">'
-      + '<div class="tech-card-header"><div class="tech-icon">' + h.icon + '</div><h3 class="tech-title">' + h.name + '</h3></div>'
-      + '<p class="project-desc">' + h.description + '</p>'
       + '</div>';
   }).join('');
 }
@@ -470,7 +683,7 @@ function openCaseStudy(projectId, updateHash) {
         + '<div class="stats-grid" style="margin-bottom:2rem;">' + metricsHtml + '</div>'
         + '<div class="case-study-section"><h3 class="case-study-h3">Problem Statement</h3>'
         + '<p class="project-desc" style="white-space:pre-line;">' + proj.problem + '</p></div>'
-        + '<div class="case-study-section"><h3 class="case-study-h3">System Architecture</h3>'
+        + '<div class="case-study-section"><h3 class="case-study-h3">' + (proj.architectureTitle || 'System Architecture') + '</h3>'
         + '<div class="diagram-container"><pre><code>' + proj.architectureDiagram + '</code></pre></div></div>'
         + '<div class="case-study-section"><h3 class="case-study-h3">Implementation Details</h3>'
         + '<p class="project-desc" style="white-space:pre-line;">' + proj.solution + '</p></div>'
