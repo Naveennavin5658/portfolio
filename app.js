@@ -1,155 +1,145 @@
-/**
- * PORTFOLIO APPLICATION LOGIC
- * Sai Naveen Srikaram | Backend Developer @ Ford Motor Company
- * Mentorship: https://www.revquix.com/u/sai_naveen
- * Direction: Cloud, DevOps, and Site Reliability Engineering roles.
- */
+/** Geeky Monk portfolio content and interactions. */
 
 const PORTFOLIO_DATA = {
   hero: {
-    name: "Sai Naveen Srikaram",
-    role: "Backend Developer @ Ford Motor Company",
-    location: "Tanuku, Andhra Pradesh",
-    headline: "Backend engineer building deeper expertise in AWS, infrastructure as code, and reliable systems.",
-    subhead: "After four years building production software, I’m focusing on cloud infrastructure and service delivery. AWS is my strength; Terraform and Docker are core tools in my workflow, and I’m currently learning Kubernetes. I also founded Geeky Monks Solutions to build useful digital products.",
     metrics: [
-      { number: "4 Years", label: "Backend at Ford" },
-      { number: "AWS", label: "Production Experience" },
-      { number: "Terraform", label: "Infrastructure as Code" },
-      { number: "Docker", label: "Container Delivery" }
+      { number: "4.5 Years", label: "Software engineering" },
+      { number: "2,000+", label: "Internal users supported" },
+      { number: "30%", label: "API timeout reduction · contributed" }
     ]
   },
 
-  expertise: [
+  engineeringCases: [
     {
-      category: "Backend & Distributed Systems",
-      icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>',
-      description: "Build Flask and NestJS services around clear API boundaries. Use guarded MongoDB updates for concurrent writes, Redis for hot reads, and Celery workers with Pub/Sub to move slow tasks off request paths.",
-      tags: ["Flask", "NestJS", "MongoDB Atomic Updates", "Redis", "Celery", "Pub/Sub"]
+      id: "enterprise-platforms",
+      category: "Backend",
+      title: "Engineering Enterprise Platforms at Scale",
+      preview: "Backend capabilities, reporting and integrations for business-critical EV charging workflows.",
+      highlight: "Platform supporting 2,000+ internal users",
+      context: "Contributed to the engineering and evolution of enterprise software platforms in the electric vehicle charging ecosystem, supporting more than 2,000 internal users.",
+      challenge: "Keep operational workflows, reporting, analytics and integrations useful and reliable as enterprise platform needs evolve.",
+      contribution: [
+        "Worked across problem discovery, technical design, implementation, QA validation and production delivery.",
+        "Built and enhanced backend capabilities for operational workflows.",
+        "Improved reporting, analytics and business visibility.",
+        "Participated in technical design and engineering decisions."
+      ],
+      technicalAreas: ["Backend engineering", "Enterprise software", "APIs and integrations", "Reporting and analytics"],
+      engineeringFocus: "Keep operational workflow and reporting needs connected through the backend work.",
+      deliveryEvidence: "Work covered problem discovery, technical design, implementation, QA validation and production delivery.",
+      impact: [
+        "Contributed to a platform serving 2,000+ internal users.",
+        "Supported the evolution of business-critical enterprise workflows."
+      ]
     },
     {
-      category: "AWS Cloud & Observability",
-      icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>',
-      description: "Production AWS work across compute (EC2), object storage (S3), serverless APIs (Lambda and API Gateway), access control (IAM), networking (VPC), relational data (RDS), and monitoring (CloudWatch). Use Dynatrace to inspect service health, request traces, dependencies, and performance signals during production investigations.",
-      tags: ["EC2", "S3", "Lambda + API Gateway", "IAM", "VPC", "RDS", "CloudWatch", "Dynatrace"]
+      id: "cloud-modernisation",
+      category: "Cloud",
+      title: "Modernising Enterprise Infrastructure Without Disruption",
+      preview: "Cloud migration and security improvements with application continuity in view.",
+      highlight: "Zero downtime · no data loss",
+      context: "Contributed to enterprise cloud migration and infrastructure modernisation while maintaining application continuity.",
+      challenge: "Modernise infrastructure and improve service, identity and API security while keeping enterprise applications reliable.",
+      contribution: [
+        "Participated in cloud migration and infrastructure modernisation.",
+        "Contributed to enterprise authentication and access-management improvements.",
+        "Worked on API security improvements and conformance remediation.",
+        "Supported application observability and monitoring improvements."
+      ],
+      technicalAreas: ["Cloud migration", "Authentication and access management", "API security", "Observability"],
+      engineeringFocus: "Keep application continuity central while contributing to migration, identity, API security and observability work.",
+      deliveryEvidence: "Contributed to a migration completed with zero downtime and no data loss; worked on API security conformance across 50+ APIs.",
+      impact: [
+        "Contributed to a migration completed with zero downtime and no data loss.",
+        "Contributed to API security improvements across 50+ APIs."
+      ]
     },
     {
-      category: "Terraform & Infrastructure as Code",
-      icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>',
-      description: "Define reusable cloud infrastructure with Terraform modules and variables. Review plan output before applying changes, separate environment configuration, and keep provisioning repeatable through versioned code.",
-      tags: ["Terraform Modules", "Variables", "Plan / Apply", "Environment Configuration"]
+      id: "charging-diagnostics",
+      category: "Reliability",
+      title: "Making EV Charging Operations More Observable",
+      preview: "Diagnostic capabilities that help operations teams investigate charger health and faults.",
+      highlight: "30% fewer API timeouts · 99%+ uptime services",
+      context: "Worked on capabilities that help operational teams investigate charging infrastructure issues, identify charger faults and improve troubleshooting.",
+      challenge: "Make charger health, slow charging, offline states and aging faults easier to investigate during production support.",
+      contribution: [
+        "Built and enhanced charger diagnostic capabilities.",
+        "Contributed to fault detection and fault-aging workflows.",
+        "Worked on performance improvements and production issue resolution.",
+        "Took ownership of production deployments and health for four services."
+      ],
+      technicalAreas: ["Backend services", "Diagnostics and fault workflows", "Performance engineering", "Production operations"],
+      engineeringFocus: "Make charger health and faults easier for operational teams to investigate.",
+      deliveryEvidence: "Owned production deployments and health for four services. The timeout and uptime figures describe service-level outcomes.",
+      impact: [
+        "Contributed to a 30% reduction in API timeouts.",
+        "Supported services maintaining 99%+ uptime."
+      ]
     },
     {
-      category: "Containers & Platforms",
-      icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 16.2A4.5 4.5 0 0 0 18 7.5a6 6 0 0 0-11.7 1.8A3.5 3.5 0 0 0 7 16.2z"/><path d="M8 20h8M10 17v3m4-3v3"/></svg>',
-      description: "Build and run consistent container images with Docker; coordinate local multi-service stacks with Compose and work with OpenShift for managed container platforms. Kubernetes is an active learning area.",
-      tags: ["Docker Images", "Compose", "OpenShift", "Kubernetes · Learning"]
+      id: "data-analytics",
+      category: "Data",
+      title: "Turning Operational Data Into Business Insights",
+      preview: "Automated reporting, resilient data exchange and more responsive analytics refreshes.",
+      highlight: "Analytics refresh: ~24 hours → ~1 hour",
+      context: "Contributed to automated reporting, data processing and enterprise system integrations.",
+      challenge: "Keep operational data synchronised and reporting useful while improving processing reliability and analytics refresh performance.",
+      contribution: [
+        "Developed and enhanced automated data-processing and reporting workflows.",
+        "Improved integrations with external enterprise systems.",
+        "Contributed to resilient data exchange with retry and fallback handling.",
+        "Optimised analytics and background processing workflows."
+      ],
+      technicalAreas: ["Data processing", "Enterprise integrations", "Automated reporting", "Background workflows"],
+      engineeringFocus: "Use retry and fallback handling for resilient data exchange while improving analytics refresh performance.",
+      deliveryEvidence: "The analytics refresh time moved from approximately 24 hours to approximately 1 hour.",
+      impact: ["Contributed to reducing analytics refresh time from approximately 24 hours to approximately 1 hour."]
+    },
+    {
+      id: "applied-ai",
+      category: "AI · Exploring",
+      title: "Exploring AI Beyond the Chat Interface",
+      preview: "LLMs and tool-integrated workflows for more context-aware enterprise support.",
+      highlight: "Exploratory work · no claimed outcome metrics",
+      context: "Explored how LLMs and tool-integrated AI applications could simplify enterprise support and operational workflows.",
+      challenge: "Help people access operational information and support workflows through AI assistants connected to useful enterprise capabilities.",
+      contribution: [
+        "Gained hands-on exposure to LLM-based applications.",
+        "Worked with retrieval-augmented generation concepts.",
+        "Explored MCP and tool-integrated workflows.",
+        "Contributed to AI-assisted support application initiatives."
+      ],
+      technicalAreas: ["Large language models", "Retrieval-augmented generation", "Model Context Protocol", "Tool-integrated applications"],
+      engineeringFocus: "Explore retrieval and tool-integrated workflows that connect LLMs with enterprise support needs.",
+      deliveryEvidence: "Exploratory work; no adoption, performance or business outcome metrics are claimed.",
+      impact: ["Exploratory work towards more intelligent and context-aware enterprise support experiences."]
     }
   ],
 
-  skillCategories: [
+  toolCategories: [
     {
-      name: "Cloud & Platforms",
-      skills: [
-        { name: "AWS", logo: "amazonwebservices/amazonwebservices-original.svg", status: "Production", details: "EC2, S3, Lambda, API Gateway, IAM, VPC, RDS, and CloudWatch." },
-        { name: "GCP", logo: "googlecloud/googlecloud-original.svg", status: "Upskilling", details: "Building familiarity with Google Cloud services and platform concepts." },
-        { name: "Vercel", logo: "vercel/vercel-original.svg", details: "Deploying web applications and serverless functions." },
-        { name: "Cloudflare Pages", logo: "cloudflare/cloudflare-original.svg", details: "Hosting static sites and frontend applications." }
-      ]
+      name: "Backend & Application Engineering",
+      status: "Professional foundation",
+      skills: ["Python", "FastAPI", "Flask", "REST APIs", "MongoDB", "SQL", "Backend Development", "API Design", "System Integration"]
     },
     {
-      name: "DevOps & Delivery",
-      skills: [
-        { name: "Terraform", logo: "terraform/terraform-original.svg", status: "Core strength", details: "Defining repeatable cloud infrastructure as code." },
-        { name: "Docker", logo: "docker/docker-original.svg", status: "Core strength", details: "Packaging and running applications in containers." },
-        { name: "Docker Compose", logo: "docker/docker-original.svg", details: "Running multi-service application environments." },
-        { name: "GitHub Actions", logo: "githubactions/githubactions-original.svg", details: "Automating repository-based build and delivery workflows." },
-        { name: "Maven", logo: "maven/maven-original.svg", details: "Managing Java builds, dependencies, and project lifecycles." },
-        { name: "OpenShift", logo: "https://cdn.simpleicons.org/redhatopenshift", details: "Working with Red Hat's Kubernetes-based container application platform." },
-        { name: "Kubernetes", logo: "kubernetes/kubernetes-plain.svg", status: "Learning", details: "Learning container orchestration and workload deployment." },
-        { name: "CI/CD", logo: "githubactions/githubactions-original.svg", details: "Automating integration, testing, and delivery." }
-      ]
+      name: "Enterprise & Production Engineering",
+      status: "Practical production experience",
+      skills: ["Enterprise Software", "Application Performance", "Production Troubleshooting", "Application Security", "Authentication & Authorisation", "Automated Testing", "Redis", "Celery"]
     },
     {
-      name: "Backend & APIs",
-      skills: [
-        { name: "Python", logo: "python/python-original.svg", details: "Building backend services and application logic." },
-        { name: "FastAPI", logo: "fastapi/fastapi-original.svg", details: "Building APIs with Python and FastAPI." },
-        { name: "Flask", logo: "flask/flask-original.svg", details: "Building lightweight Python APIs and services." },
-        { name: "Django", logo: "django/django-plain.svg", details: "Building web applications with Django." },
-        { name: "NestJS", logo: "nestjs/nestjs-original.svg", details: "Structuring server-side applications with NestJS." },
-        { name: "Node.js", logo: "nodejs/nodejs-original.svg", details: "Running JavaScript on the server." },
-        { name: "API Design", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg", details: "Designing clear, consistent service interfaces." },
-        { name: "System Design", logo: "https://api.iconify.design/lucide/network.svg", details: "Reasoning about components, boundaries, and trade-offs." }
-      ]
+      name: "Cloud & Infrastructure",
+      status: "Practical exposure · depth varies by tool",
+      skills: [{ name: "Google Cloud Platform", status: "Upskilling" }, "Docker", { name: "OpenShift", status: "Learning" }, "Amazon S3", "CI/CD", "Dynatrace", "Datadog", "Cloud Infrastructure"]
     },
     {
-      name: "Data & Messaging",
-      skills: [
-        { name: "MongoDB", logo: "mongodb/mongodb-original.svg", details: "Document storage and atomic data operations." },
-        { name: "PostgreSQL", logo: "postgresql/postgresql-original.svg", details: "Relational data modeling and SQL queries." },
-        { name: "Redis", logo: "redis/redis-original.svg", details: "Caching, queues, and publish-subscribe messaging." },
-        { name: "Celery", logo: "https://cdn.simpleicons.org/celery", details: "Processing asynchronous tasks in the background." },
-        { name: "Pub/Sub", logo: "redis/redis-original.svg", details: "Sending event messages between services." },
-        { name: "Audit Logging", logo: "https://api.iconify.design/lucide/notebook-pen.svg", details: "Recording important data and operational changes." },
-        { name: "Atomic Concurrency", logo: "mongodb/mongodb-original.svg", details: "Protecting shared state with atomic database updates." }
-      ]
-    },
-    {
-      name: "Frontend",
-      skills: [
-        { name: "React", logo: "react/react-original.svg", details: "Building component-based application interfaces." },
-        { name: "JavaScript", logo: "javascript/javascript-original.svg", details: "Adding behavior and interaction to web applications." },
-        { name: "HTML5", logo: "html5/html5-original.svg", details: "Structuring accessible web content." },
-        { name: "CSS3", logo: "css3/css3-original.svg", details: "Styling responsive layouts and interfaces." }
-      ]
-    },
-    {
-      name: "Reliability & Operations",
-      skills: [
-        { name: "Observability", logo: "https://api.iconify.design/lucide/activity.svg", details: "Using signals to understand service health and behavior." },
-        { name: "Dynatrace", logo: "dynatrace/dynatrace-original.svg", details: "Inspecting traces, service health, dependencies, and performance signals." },
-        { name: "Reliability Engineering", logo: "https://api.iconify.design/lucide/shield-check.svg", details: "Designing services for resilience and dependable operation." },
-        { name: "Health Checks", logo: "https://api.iconify.design/lucide/heart-pulse.svg", details: "Detecting unhealthy services and dependencies." },
-        { name: "Caching", logo: "redis/redis-original.svg", details: "Reducing repeated work and backend load." },
-        { name: "Async Queues", logo: "https://cdn.simpleicons.org/celery", details: "Moving longer-running work out of request paths." },
-        { name: "Incident Response", logo: "https://api.iconify.design/lucide/siren.svg", details: "Investigating service impact and coordinating recovery." }
-      ]
+      name: "Applied AI & Intelligent Automation",
+      status: "Emerging capabilities · actively exploring",
+      skills: ["Large Language Models", "Generative AI", "Retrieval-Augmented Generation", "Model Context Protocol", "AI Agents", "Intelligent Automation"]
     }
   ],
 
   projects: [
-    {
-      id: "ford-production-systems",
-      title: "Production Cloud & Backend Engineering",
-      subtitle: "Anonymized production experience at Ford",
-      resumeLine: "Orchestrated an AWS-to-GCP migration for three internal tools with zero downtime and zero data loss; engineered Flask APIs for 2,000+ users and reduced timeouts by 30% through MongoDB optimization.",
-      category: "Production Experience · Anonymized",
-      badge: "Ford · Details Generalized",
-      comingSoon: false,
-      stack: ["AWS", "GCP", "Flask", "MongoDB", "IAM", "Dynatrace", "42Crunch"],
-      metrics: { migration: "3 Internal Tools", downtime: "Zero", dataLoss: "Zero", apiUsers: "2,000+", timeouts: "30% Fewer" },
-      problem: "Three internal back-office tools needed to move from AWS to GCP while preserving availability and data integrity. Separately, production APIs needed to handle growing usage, reduce timeouts, and strengthen inter-service authentication and API security.",
-      architectureTitle: "Production Work Summary",
-      architectureDiagram: `[ 3 internal tools ]
-       AWS  --->  GCP
-     zero downtime · zero data loss
-
-[ Flask REST APIs ] ---> [ MongoDB ]
-   2,000+ users · 30% fewer timeouts
-
-[ 6 services ] ---> [ dynamically generated IAM tokens ]
-[ 50+ APIs ] ---> [ 42Crunch security checks ]
-[ Owned services ] ---> [ 99%+ uptime ]`,
-      solution: "I coordinated cross-team planning and orchestration for the AWS-to-GCP migration of three internal back-office tools, completing it with zero downtime and no data loss. In related production work, I engineered Flask APIs serving more than 2,000 users and reduced API timeouts by 30% through MongoDB optimization. I also replaced hard-coded inter-service API keys with dynamically generated IAM tokens for six services and secured more than 50 APIs to enterprise standards with 42Crunch. Internal system names and implementation details are intentionally omitted.",
-      outcomes: [
-        "Migrated three internal back-office tools from AWS to GCP with zero downtime and zero data loss.",
-        "Reduced API timeouts by 30% through MongoDB optimization for Flask APIs serving 2,000+ users.",
-        "Replaced hard-coded API keys with dynamically generated IAM tokens across six services.",
-        "Secured 50+ APIs with 42Crunch and maintained 99%+ uptime for owned services.",
-        "Production details are generalized to respect employer confidentiality."
-      ]
-    },
     {
       id: "surgelink",
       title: "SurgeLink",
@@ -157,9 +147,9 @@ const PORTFOLIO_DATA = {
       resumeLine: "Designed and built a Docker Compose multi-service prototype for hospital capacity coordination, with guarded concurrent reservations, Redis caching, and asynchronous notifications.",
       category: "Independent Prototype · Distributed Systems",
       badge: "Independent Prototype",
-      comingSoon: false,
       bannerImage: "assets/surgelink_banner.png",
       liveLink: "https://surge-link-swart.vercel.app/login",
+      sourceLink: "https://github.com/Naveennavin5658/SurgeLink",
       stack: ["Flask", "Celery", "Redis", "MongoDB", "ReactJS", "Docker Compose"],
       metrics: { architecture: "3 Services", concurrency: "Atomic Guard", caching: "Redis Layer", status: "Prototype on Vercel" },
       problem: "During surges (flu season, mass casualty events, flooding), hospitals have no shared view of available ICU, oxygen, or general beds. Ambulance dispatchers have to call hospitals one by one. The core technical challenge is ensuring two clinicians at different hospitals can never claim the last available bed at the same time.",
@@ -190,6 +180,11 @@ const PORTFOLIO_DATA = {
 • Service B (Transfer Coordinator - Flask): Atomic reservation using MongoDB findOneAndUpdate with decrement-with-guard pattern.
 • Service C (Notification Worker - Celery + Redis): Publishes updates over Redis Pub/Sub.
 • Healthcare Audit Log: Immutable log entries for every capacity update and transfer decision.`,
+      designDecisions: [
+        "Use a guarded atomic MongoDB update for the last-bed reservation path, so concurrent requests cannot decrement available capacity below zero.",
+        "Set the Redis capacity cache to a 10-second TTL to align with the dashboard polling interval and avoid repeating the same reads.",
+        "Use Server-Sent Events for one-way transfer updates, with Redis Pub/Sub bridging service events to the frontend."
+      ],
       outcomes: [
         "Prevents race conditions using database-level atomic guards under concurrent requests.",
         "Reduces database reads by 85% via Redis capacity caching.",
@@ -204,9 +199,9 @@ const PORTFOLIO_DATA = {
       resumeLine: "Built a React website for my school, using AWS Lambda for dynamic triggers and Docker in the application workflow.",
       category: "Community Build · Education",
       badge: "Community Project",
-      comingSoon: false,
       bannerImage: "assets/image.png",
       liveLink: "https://sfsschooltanuku.com/",
+      sourceLink: "https://github.com/Naveennavin5658/SFS-Tanuku-Website",
       stack: ["React", "AWS Lambda", "Docker"],
       metrics: { frontend: "React", compute: "AWS Lambda", containers: "Docker" },
       problem: "School information, achievements, galleries, results, and alumni updates needed a clear digital home for students, families, alumni, and the wider community.",
@@ -233,7 +228,6 @@ const PORTFOLIO_DATA = {
       resumeLine: "A Geeky Monks Solutions collaboration presenting Arconeers as one place to explore AEC services, sectors, and project consultations.",
       category: "Geeky Monks Collaboration · AEC",
       badge: "Collaborated Project",
-      comingSoon: false,
       bannerImage: "https://arconeers.com/airo-assets/images/pages/home/service-architecture",
       liveLink: "https://arconeers.com/",
       stack: ["Architecture", "Engineering", "BIM", "Construction"],
@@ -262,116 +256,339 @@ Nine service areas · Six building sectors`,
         "Provides a multi-step appointment flow for consultation requests.",
         "Live site: https://arconeers.com/"
       ]
-    },
+    }
   ],
 
-  mentorship: {
-    title: "1-on-1 Mentorship on RevQuix",
-    revquixUrl: "https://www.revquix.com/u/sai_naveen",
-    body: "Having gone from struggling with basic API routes to shipping production microservices at Ford, I actively mentor engineers 1-on-1 on RevQuix. I help developers master atomic concurrency, API design, caching, system design, and taking full feature ownership.",
-    tags: ["RevQuix Verified Mentor", "Atomic Concurrency", "API Design", "Backend Systems"]
-  },
-
   gallery: [
-    {
-      type: "image",
-      image: "assets/photo1_isha.jpg",
-      title: "Isha Yoga Center",
-      desc: "When you can't meet him directly, try getting a picture with his cutout."
-    },
-    {
-      type: "image",
-      image: "assets/photo3_mountain_trek.jpg",
-      title: "Velliangiri Trek",
-      desc: "A trek every year to Velliangiri to prove my legs can still carry me."
-    },
-    {
-      type: "image",
-      image: "assets/photo4_adiyogi_family.jpg",
-      title: "Adiyogi at Night",
-      desc: "Making my parents trust that I don't end up becoming a brahmachari."
-    },
-    {
-      type: "video",
-      video: "assets/naveen6.mp4",
-      title: "Generous Gym member",
-      desc: "I pay for 3 months, hit the gym for 3 days..."
-    },
-    {
-      type: "image",
-      image: "assets/photo5_book_signing.jpg",
-      title: "Compulsive acts",
-      desc: "I reach out to my idols and buy their books, complete till half and feed the rest for termites."
-    }
+    { type: "image", image: "assets/photo1_isha.jpg", title: "Isha Yoga Center", desc: "When you can't meet him directly, try getting a picture with his cutout." },
+    { type: "image", image: "assets/photo3_mountain_trek.jpg", title: "Velliangiri Trek", desc: "A trek every year to Velliangiri to prove my legs can still carry me." },
+    { type: "image", image: "assets/photo4_adiyogi_family.jpg", title: "Adiyogi at Night", desc: "Making my parents trust that I don't end up becoming a brahmachari." },
+    { type: "video", video: "assets/naveen6.mp4", title: "Generous Gym member", desc: "I pay for 3 months, hit the gym for 3 days..." },
+    { type: "image", image: "assets/photo5_book_signing.jpg", title: "Compulsive acts", desc: "I reach out to my idols and buy their books, complete till half and feed the rest for termites." }
   ],
 
   futureProjects: [
-    {
-      title: "Terraform AWS Environment",
-      description: "Planned lab: provision a small AWS environment with Terraform, publish its architecture, and include clear setup and teardown instructions."
-    },
-    {
-      title: "Kubernetes Deployment Lab",
-      description: "Learning lab: deploy a Dockerized service to Kubernetes and document Deployments, Services, probes, configuration, and resource limits."
-    }
-  ],
-
-  contact: {
-    email: "naveennavin5659@gmail.com",
-    phone: "9381605659",
-    github: "https://github.com/Naveennavin5658",
-    linkedin: "https://www.linkedin.com/in/sai-naveen5659/",
-    revquix: "https://www.revquix.com/u/sai_naveen",
-    location: "Tanuku, Andhra Pradesh, India"
-  }
+    { title: "Terraform AWS Environment", description: "Planned lab: provision a small AWS environment with Terraform, publish its architecture, and include clear setup and teardown instructions." },
+    { title: "Kubernetes Deployment Lab", description: "Learning lab: deploy a Dockerized service to Kubernetes and document Deployments, Services, probes, configuration, and resource limits." }
+  ]
 };
 
-/* ===================== INIT ===================== */
-document.addEventListener('DOMContentLoaded', function () {
+const TOOL_LOGOS = {
+  Python: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg",
+  FastAPI: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg",
+  Flask: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg",
+  MongoDB: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg",
+  Redis: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg",
+  Celery: "https://cdn.simpleicons.org/celery",
+  "Google Cloud Platform": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg",
+  Docker: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg",
+  OpenShift: "https://cdn.simpleicons.org/redhatopenshift",
+  "Amazon S3": "https://cdn.simpleicons.org/amazons3",
+  Dynatrace: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dynatrace/dynatrace-original.svg",
+  Datadog: "https://cdn.simpleicons.org/datadog"
+};
+
+const TOOL_LOGO_MARKS = {
+  Python: "Py", FastAPI: "API", Flask: "Fl", MongoDB: "DB", Redis: "Re", Celery: "Ce",
+  "Google Cloud Platform": "GCP", Docker: "Dk", OpenShift: "OS", "Amazon S3": "S3", Dynatrace: "Dt", Datadog: "DD"
+};
+const TOOL_CONCEPT_MARKS = { "REST APIs": "API", SQL: "SQL", "API Design": "API", "System Integration": "INT" };
+
+let lastModalTrigger = null;
+
+document.addEventListener("DOMContentLoaded", function () {
   initTheme();
+  initNavigation();
   renderHero();
-  renderTechGrid();
-  renderSkillsCarousel();
-  renderProjectsGrid();
-  renderMentorship();
+  renderEngineeringCases();
+  renderToolGroups();
+  renderProjects();
+  renderLearningQueue();
   renderGallery();
+  initCaseStudyDrawer();
   initRouting();
   initPortfolioVisitCount();
 });
 
-/* ===================== THEME ===================== */
 function initTheme() {
-  var themeToggle = document.getElementById('themeToggle');
-  var stored = localStorage.getItem('theme') || 'light';
-  document.documentElement.setAttribute('data-theme', stored);
-  updateThemeIcon(stored);
-  if (themeToggle) {
-    themeToggle.addEventListener('click', function () {
-      var cur = document.documentElement.getAttribute('data-theme');
-      var next = cur === 'dark' ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', next);
-      localStorage.setItem('theme', next);
-      updateThemeIcon(next);
-    });
-  }
+  const button = document.getElementById("themeToggle");
+  const storedTheme = localStorage.getItem("theme") || "dark";
+  document.documentElement.setAttribute("data-theme", storedTheme);
+  updateThemeIcon(storedTheme);
+
+  button.addEventListener("click", function () {
+    const nextTheme = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", nextTheme);
+    localStorage.setItem("theme", nextTheme);
+    updateThemeIcon(nextTheme);
+  });
 }
 
 function updateThemeIcon(theme) {
-  var btn = document.getElementById('themeToggle');
-  if (!btn) return;
-  btn.innerHTML = theme === 'dark'
-    ? '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>'
-    : '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+  const button = document.getElementById("themeToggle");
+  button.innerHTML = theme === "dark"
+    ? '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg>'
+    : '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+  const themeColor = document.querySelector('meta[name="theme-color"]');
+  if (themeColor) themeColor.setAttribute("content", theme === "dark" ? "#121110" : "#FAF8F5");
+}
+
+function initNavigation() {
+  const button = document.getElementById("navToggle");
+  const nav = document.getElementById("primaryNav");
+  const links = nav.querySelectorAll("a");
+
+  button.addEventListener("click", function () {
+    const expanded = button.getAttribute("aria-expanded") === "true";
+    button.setAttribute("aria-expanded", String(!expanded));
+    nav.classList.toggle("is-open", !expanded);
+  });
+
+  links.forEach(function (link) {
+    link.addEventListener("click", function () {
+      button.setAttribute("aria-expanded", "false");
+      nav.classList.remove("is-open");
+      nav.querySelectorAll("details[open]").forEach(function (details) { details.open = false; });
+    });
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+      button.setAttribute("aria-expanded", "false");
+      nav.classList.remove("is-open");
+      nav.querySelectorAll("details[open]").forEach(function (details) { details.open = false; });
+    }
+  });
+}
+
+function renderHero() {
+  document.getElementById("heroStats").innerHTML = PORTFOLIO_DATA.hero.metrics.map(function (metric) {
+    return '<div class="stat-item"><span class="stat-number">' + metric.number + '</span><span class="stat-label">' + metric.label + '</span></div>';
+  }).join("");
+}
+
+function renderEngineeringCases() {
+  const list = document.getElementById("engineeringCases");
+  list.innerHTML = PORTFOLIO_DATA.engineeringCases.map(function (item, index) {
+    return '<button class="case-study-preview" type="button" data-case-id="' + item.id + '" data-case-type="engineering" aria-label="Read case study: ' + item.title + '">'
+      + '<span class="case-index">0' + (index + 1) + '</span>'
+      + '<span class="case-preview-main"><span class="case-category">' + item.category + '</span><span class="case-preview-title">' + item.title + '</span><span class="case-preview-copy">' + item.preview + '</span></span>'
+      + '<span class="case-impact"><span>Impact</span><strong>' + item.highlight + '</strong></span>'
+      + '<span class="case-open-mark" aria-hidden="true">↗</span>'
+      + '</button>';
+  }).join("");
+
+  list.querySelectorAll(".case-study-preview").forEach(function (button) {
+    button.addEventListener("click", function () {
+      openCaseStudy(button.dataset.caseId, "engineering");
+    });
+  });
+}
+
+function renderToolGroups() {
+  const container = document.getElementById("toolGroups");
+  container.innerHTML = PORTFOLIO_DATA.toolCategories.map(function (group, index) {
+    const skills = group.skills.map(function (skill) {
+      const name = typeof skill === "string" ? skill : skill.name;
+      const logoUrl = TOOL_LOGOS[name];
+      const visual = logoUrl
+        ? '<span class="tool-tag-logo"><img class="tool-logo" src="' + logoUrl + '" alt="" loading="lazy"><span class="tool-logo-fallback" aria-hidden="true" hidden>' + TOOL_LOGO_MARKS[name] + '</span></span>'
+        : TOOL_CONCEPT_MARKS[name] ? '<span class="tool-tag-mark" aria-hidden="true">' + TOOL_CONCEPT_MARKS[name] + '</span>' : "";
+      const status = typeof skill === "string" ? "" : '<small>' + skill.status + '</small>';
+      return '<li' + (visual ? ' class="has-visual"' : "") + '>' + visual + '<span class="tool-name">' + name + '</span>' + status + '</li>';
+    }).join("");
+    return '<article class="tool-group"><div class="tool-group-heading"><span class="tool-group-index">0' + (index + 1) + '</span><div><h3>' + group.name + '</h3><p>' + group.status + '</p></div></div><ul class="tool-tags" aria-label="' + group.name + '">' + skills + '</ul></article>';
+  }).join("");
+
+  container.addEventListener("error", function (event) {
+    const image = event.target;
+    if (image.matches(".tool-logo")) {
+      image.hidden = true;
+      image.nextElementSibling.hidden = false;
+    }
+  }, true);
+}
+
+function renderLearningQueue() {
+  document.getElementById("futureProjectsContainer").innerHTML = PORTFOLIO_DATA.futureProjects.map(function (project) {
+    return '<article class="learning-queue-item"><h4>' + project.title + '</h4><p>' + project.description + '</p></article>';
+  }).join("");
+}
+
+function renderProjects() {
+  const container = document.getElementById("projectsGridContainer");
+  container.innerHTML = PORTFOLIO_DATA.projects.map(function (project) {
+    const banner = project.bannerImage
+      ? '<div class="project-banner"><img src="' + project.bannerImage + '" alt="" loading="lazy"></div>'
+      : '<div class="project-banner"><div class="banner-diagram-mock"><code>[ ' + project.stack.slice(0, 3).join(" · ") + ' ]</code></div></div>';
+    const liveLink = project.liveLink
+      ? '<a href="' + project.liveLink + '" target="_blank" rel="noopener noreferrer" class="badge badge-emerald">Live project ↗</a>'
+      : "";
+    const sourceLink = project.sourceLink
+      ? '<a href="' + project.sourceLink + '" target="_blank" rel="noopener noreferrer" class="badge badge-stone">Source ↗</a>'
+      : "";
+
+    return '<article class="project-card">' + banner
+      + '<div class="project-content"><div class="project-card-meta"><span class="badge badge-terracotta">' + project.badge + '</span><span class="project-card-links">' + liveLink + sourceLink + '</span></div>'
+      + '<h3 class="project-title">' + project.title + '</h3><p class="project-subtitle">' + project.subtitle + '</p>'
+      + '<p class="project-desc">' + project.resumeLine + '</p>'
+      + '<div class="project-footer"><div class="tech-tags">' + project.stack.slice(0, 3).map(function (skill) { return '<span class="badge badge-stone">' + skill + '</span>'; }).join("") + '</div>'
+      + '<button class="case-study-link project-open" type="button" data-case-id="' + project.id + '" data-case-type="project" aria-label="Read project details: ' + project.title + '">Details <span aria-hidden="true">↗</span></button></div>'
+      + '</div></article>';
+  }).join("");
+
+  container.querySelectorAll(".project-open").forEach(function (button) {
+    button.addEventListener("click", function () {
+      openCaseStudy(button.dataset.caseId, "project");
+    });
+  });
+}
+
+function renderGallery() {
+  const container = document.getElementById("galleryGridContainer");
+  container.innerHTML = PORTFOLIO_DATA.gallery.map(function (item) {
+    const media = item.type === "video"
+      ? '<video controls playsinline preload="metadata" aria-label="' + item.title + '"><source src="' + item.video + '" type="video/mp4"></video>'
+      : '<img src="' + item.image + '" alt="' + item.title + '" class="gallery-img">';
+
+    return '<article class="gallery-scroll-card"><div class="gallery-media-frame">' + media + '</div>'
+      + '<div class="gallery-caption"><h3>' + item.title + '</h3><p>' + item.desc + '</p></div></article>';
+  }).join("");
+}
+
+function initCaseStudyDrawer() {
+  const overlay = document.getElementById("modalOverlay");
+  document.getElementById("drawerClose").addEventListener("click", function () { closeCaseStudy(); });
+  overlay.addEventListener("click", function (event) {
+    if (event.target === overlay) closeCaseStudy();
+  });
+  document.addEventListener("keydown", function (event) {
+    if (!overlay.classList.contains("active")) return;
+    if (event.key === "Escape") {
+      closeCaseStudy();
+      return;
+    }
+    if (event.key === "Tab") trapDrawerFocus(event, overlay.querySelector(".modal-drawer"));
+  });
+}
+
+function trapDrawerFocus(event, drawer) {
+  const focusable = Array.from(drawer.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])'));
+  if (!focusable.length) return;
+  const first = focusable[0];
+  const last = focusable[focusable.length - 1];
+  if (event.shiftKey && document.activeElement === first) {
+    event.preventDefault();
+    last.focus();
+  } else if (!event.shiftKey && document.activeElement === last) {
+    event.preventDefault();
+    first.focus();
+  }
+}
+
+function initRouting() {
+  window.addEventListener("hashchange", checkRoute);
+  window.addEventListener("popstate", checkRoute);
+  checkRoute();
+}
+
+function checkRoute() {
+  const match = window.location.hash.match(/^#\/(engineering|projects)\/([^/]+)$/);
+  if (!match) {
+    closeCaseStudy(false);
+    return;
+  }
+  openCaseStudy(decodeURIComponent(match[2]), match[1] === "engineering" ? "engineering" : "project", false);
+}
+
+function openCaseStudy(id, type, updateHash) {
+  const item = type === "engineering"
+    ? PORTFOLIO_DATA.engineeringCases.find(function (entry) { return entry.id === id; })
+    : PORTFOLIO_DATA.projects.find(function (entry) { return entry.id === id; });
+  if (!item) return;
+
+  if (updateHash !== false) {
+    const nextHash = '#/' + (type === "engineering" ? "engineering" : "projects") + '/' + encodeURIComponent(id);
+    if (window.location.hash !== nextHash) window.history.pushState(null, "", nextHash);
+  }
+  lastModalTrigger = document.activeElement;
+  const drawer = document.querySelector(".modal-drawer");
+  document.getElementById("caseStudyDrawerContent").innerHTML = type === "engineering"
+    ? renderEngineeringDetail(item)
+    : renderProjectDetail(item);
+
+  const overlay = document.getElementById("modalOverlay");
+  overlay.inert = false;
+  overlay.classList.add("active");
+  overlay.setAttribute("aria-hidden", "false");
+  document.body.style.overflow = "hidden";
+  document.getElementById("drawerClose").focus();
+  drawer.scrollTop = 0;
+}
+
+function renderEngineeringDetail(item) {
+  return '<header class="case-study-header"><span class="badge badge-terracotta">' + item.category + ' · Anonymised case study</span>'
+    + '<h2 class="case-study-title" id="caseStudyTitle">' + item.title + '</h2></header>'
+    + detailSection("Context", '<p>' + item.context + '</p>')
+    + detailSection("The engineering challenge", '<p>' + item.challenge + '</p>')
+    + detailSection("My contribution", '<ul>' + item.contribution.map(function (line) { return '<li>' + line + '</li>'; }).join("") + '</ul>')
+    + detailSection("Engineering focus &amp; delivery evidence", '<p>' + item.engineeringFocus + '</p><p class="case-evidence">' + item.deliveryEvidence + '</p>')
+    + detailSection("Technical areas involved", '<div class="tech-tags">' + item.technicalAreas.map(function (tag) { return '<span class="badge badge-stone">' + tag + '</span>'; }).join("") + '</div>')
+    + detailSection("Measurable impact", '<ul>' + item.impact.map(function (line) { return '<li>' + line + '</li>'; }).join("") + '</ul>')
+    + (item.id === "applied-ai" ? '<p class="case-study-footnote">This work is exploratory. No adoption or business outcome metrics are claimed.</p>' : "");
+}
+
+function detailSection(title, body) {
+  return '<section class="case-study-section"><h3 class="case-study-h3">' + title + '</h3>' + body + '</section>';
+}
+
+function renderProjectDetail(project) {
+  const metricCards = Object.entries(project.metrics || {}).map(function (entry) {
+    return '<div class="project-detail-metric"><strong>' + entry[1] + '</strong><span>' + entry[0].replace(/([A-Z])/g, " $1") + '</span></div>';
+  }).join("");
+  const architecture = project.architectureDiagram
+    ? detailSection(project.architectureTitle || "Project flow", '<div class="diagram-container"><pre><code>' + project.architectureDiagram + '</code></pre></div>')
+    : "";
+  const designDecisions = project.designDecisions
+    ? detailSection("Design decisions", '<ul>' + project.designDecisions.map(function (decision) { return '<li>' + decision + '</li>'; }).join("") + '</ul>')
+    : "";
+  const projectLinks = [];
+  if (project.liveLink) projectLinks.push('<a class="btn btn-terracotta" target="_blank" rel="noopener noreferrer" href="' + project.liveLink + '">Visit project ↗</a>');
+  if (project.sourceLink) projectLinks.push('<a class="btn" target="_blank" rel="noopener noreferrer" href="' + project.sourceLink + '">View source on GitHub ↗</a>');
+
+  return '<header class="case-study-header"><span class="badge badge-terracotta">' + project.category + '</span>'
+    + '<h2 class="case-study-title" id="caseStudyTitle">' + project.title + '</h2><p class="section-desc">' + project.subtitle + '</p>'
+    + '<div class="hero-meta">' + project.stack.map(function (skill) { return '<span class="badge badge-stone">' + skill + '</span>'; }).join("") + '</div>'
+    + '<div class="project-detail-links">' + projectLinks.join("") + '</div></header>'
+    + '<div class="project-detail-metrics">' + metricCards + '</div>'
+    + detailSection("Context", '<p>' + project.problem + '</p>')
+    + designDecisions
+    + architecture
+    + detailSection("What I built", '<p>' + project.solution + '</p>')
+    + detailSection("Highlights", '<ul>' + project.outcomes.map(function (line) { return '<li>' + line + '</li>'; }).join("") + '</ul>');
+}
+
+function closeCaseStudy(updateHash) {
+  const overlay = document.getElementById("modalOverlay");
+  if (!overlay || !overlay.classList.contains("active")) return;
+  overlay.classList.remove("active");
+  overlay.setAttribute("aria-hidden", "true");
+  overlay.inert = true;
+  document.body.style.overflow = "";
+  if (updateHash !== false && /^#\/(engineering|projects)\//.test(window.location.hash)) {
+    window.history.replaceState(null, "", window.location.pathname + window.location.search);
+  }
+  if (lastModalTrigger && typeof lastModalTrigger.focus === "function") lastModalTrigger.focus();
 }
 
 function initPortfolioVisitCount() {
-  var register = document.getElementById('visitorRegister');
-  var count = document.getElementById('portfolioVisitCount');
+  const register = document.getElementById("visitorRegister");
+  const count = document.getElementById("portfolioVisitCount");
   if (!register || !count) return;
 
-  fetch('/api/portfolio-visits')
+  fetch("/api/portfolio-visits")
     .then(function (response) {
-      if (!response.ok) throw new Error('Visit count request failed');
+      if (!response.ok) throw new Error("Visit count request failed");
       return response.json();
     })
     .then(function (result) {
@@ -379,331 +596,5 @@ function initPortfolioVisitCount() {
       count.textContent = new Intl.NumberFormat().format(result.pageViews);
       register.hidden = false;
     })
-    .catch(function (error) {
-      console.warn('Portfolio visit count unavailable.', error);
-    });
-}
-
-/* ===================== HERO ===================== */
-function renderHero() {
-  var h = PORTFOLIO_DATA.hero;
-  var headlineEl = document.getElementById('heroHeadline');
-  var subheadEl = document.getElementById('heroSubhead');
-  var statsEl = document.getElementById('heroStats');
-  if (headlineEl) headlineEl.textContent = h.headline;
-  if (subheadEl) subheadEl.textContent = h.subhead;
-  if (statsEl) {
-    statsEl.innerHTML = h.metrics.map(function (m) {
-      return '<div class="stat-item"><span class="stat-number">' + m.number + '</span><span class="stat-label">' + m.label + '</span></div>';
-    }).join('');
-  }
-}
-
-/* ===================== TECH GRID ===================== */
-function renderTechGrid() {
-  var container = document.getElementById('techGridContainer');
-  if (!container) return;
-  container.innerHTML = PORTFOLIO_DATA.expertise.map(function (item) {
-    return '<div class="tech-card">'
-      + '<div class="tech-card-header"><div class="tech-icon">' + item.icon + '</div><h3 class="tech-title">' + item.category + '</h3></div>'
-      + '<p class="project-desc">' + item.description + '</p>'
-      + '<div class="tech-tags">' + item.tags.map(function (t) { return '<span class="badge badge-stone">' + t + '</span>'; }).join('') + '</div>'
-      + '</div>';
-  }).join('');
-}
-
-/* ===================== SKILL CAROUSEL ===================== */
-function renderSkillsCarousel() {
-  var track = document.getElementById('skillTrack');
-  var playbackButton = document.getElementById('skillPlaybackToggle');
-  if (!track || !playbackButton) return;
-
-  var iconBase = 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/';
-  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var isPlaying = !reduceMotion;
-  var direction = 1;
-  var skills = PORTFOLIO_DATA.skillCategories.reduce(function (allSkills, category) {
-    return allSkills.concat(category.skills);
-  }, []);
-
-  function setPlayback(playing) {
-    isPlaying = playing;
-    playbackButton.setAttribute('aria-pressed', String(playing));
-    playbackButton.setAttribute('aria-label', playing ? 'Pause skills carousel' : 'Play skills carousel');
-    playbackButton.title = playing ? 'Pause skills carousel' : 'Play skills carousel';
-    playbackButton.innerHTML = playing
-      ? '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>'
-      : '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.8v14.4c0 .8.9 1.3 1.6.9l11-7.2a1.1 1.1 0 0 0 0-1.8l-11-7.2c-.7-.4-1.6.1-1.6.9Z"/></svg>';
-  }
-
-  function scrollSkills(stepDirection) {
-    var firstCard = track.querySelector('.skill-card');
-    if (!firstCard) return stepDirection;
-
-    var gap = parseFloat(window.getComputedStyle(track).columnGap) || 0;
-    var step = firstCard.getBoundingClientRect().width + gap;
-    var maxScroll = track.scrollWidth - track.clientWidth;
-    if (maxScroll <= 1) return stepDirection;
-
-    var nextScroll = track.scrollLeft + stepDirection * step;
-    if (stepDirection > 0 && nextScroll >= maxScroll - 1) {
-      nextScroll = maxScroll;
-      stepDirection = -1;
-    } else if (stepDirection < 0 && nextScroll <= 1) {
-      nextScroll = 0;
-      stepDirection = 1;
-    }
-
-    track.scrollTo({ left: nextScroll, behavior: reduceMotion ? 'auto' : 'smooth' });
-    return stepDirection;
-  }
-
-  function renderSkill(skill) {
-    var isExternalLogo = skill.logo && skill.logo.indexOf('http') === 0;
-    var logoUrl = skill.logo ? (isExternalLogo ? skill.logo : iconBase + skill.logo) : '';
-    var logoHtml = logoUrl
-      ? '<img class="skill-logo-image" src="' + logoUrl + '" alt="" loading="lazy">'
-      : '';
-    var fallback = '<span class="skill-logo-fallback" aria-hidden="true"' + (logoUrl ? ' hidden' : '') + '>'
-      + (skill.mark || skill.name.slice(0, 2).toUpperCase()) + '</span>';
-    var statusHtml = skill.status
-      ? '<span class="skill-status">' + skill.status + '</span>'
-      : '<span class="skill-status-placeholder" aria-hidden="true"></span>';
-    var detailsHtml = skill.details
-      ? '<p class="skill-details">' + skill.details + '</p>'
-      : '';
-
-    return '<article class="skill-card" role="listitem">'
-      + '<div class="skill-logo">' + logoHtml + fallback + '</div>'
-      + '<h3 class="skill-name">' + skill.name + '</h3>'
-      + statusHtml
-      + detailsHtml
-      + '</article>';
-  }
-
-  function advanceSkills() {
-    if (!isPlaying || track.matches(':hover') || track.matches(':focus-within')) return;
-    direction = scrollSkills(direction);
-  }
-
-  track.innerHTML = skills.map(renderSkill).join('');
-  track.addEventListener('keydown', function (event) {
-    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
-      event.preventDefault();
-      direction = event.key === 'ArrowRight' ? 1 : -1;
-      direction = scrollSkills(direction);
-    }
-  });
-  track.addEventListener('error', function (event) {
-    var image = event.target;
-    if (image.matches('.skill-logo-image')) {
-      image.hidden = true;
-      image.nextElementSibling.hidden = false;
-    }
-  }, true);
-  playbackButton.addEventListener('click', function () {
-    setPlayback(!isPlaying);
-  });
-
-  setPlayback(isPlaying);
-  window.setInterval(advanceSkills, 2400);
-}
-
-/* ===================== PROJECTS GRID ===================== */
-function renderProjectsGrid() {
-  var container = document.getElementById('projectsGridContainer');
-  if (!container) return;
-
-  container.innerHTML = PORTFOLIO_DATA.projects.map(function (proj) {
-    var bannerHtml;
-    if (proj.bannerImage) {
-      bannerHtml = '<div class="project-banner" style="padding:0;overflow:hidden;">'
-        + '<img src="' + proj.bannerImage + '" alt="' + proj.title + '" style="width:100%;height:100%;object-fit:cover;">'
-        + '</div>';
-    } else if (proj.comingSoon) {
-      bannerHtml = '<div class="project-banner"><div class="banner-diagram-mock" style="border-style:dashed;opacity:0.5;"><code style="font-size:0.9rem;">\uD83D\uDEA7 Coming Soon</code></div></div>';
-    } else {
-      bannerHtml = '<div class="project-banner"><div class="banner-diagram-mock"><code>[ ' + proj.stack.slice(0, 3).join(' \u2022 ') + ' ]</code></div></div>';
-    }
-
-    var liveTag = proj.liveLink
-      ? '<a href="' + proj.liveLink + '" target="_blank" onclick="event.stopPropagation()" class="badge badge-emerald" style="text-decoration:none;">Live App \u2197</a>'
-      : '';
-
-    var titleStyle = proj.comingSoon ? ' style="opacity:0.6"' : '';
-    var subtitleStyle = proj.comingSoon ? ' style="font-weight:600;color:var(--text-primary);margin-bottom:0.4rem;font-size:0.88rem;opacity:0.5;"' : ' style="font-weight:600;color:var(--text-primary);margin-bottom:0.4rem;font-size:0.88rem;"';
-    var descStyle = proj.comingSoon ? ' style="color:var(--text-tertiary);font-style:italic;"' : '';
-    var descText = proj.comingSoon ? 'Full case study write-up coming soon \u2014 built at Ford.' : proj.resumeLine;
-
-    return '<div class="project-card" onclick="openCaseStudy(\'' + proj.id + '\')">'
-      + bannerHtml
-      + '<div class="project-content">'
-      + '<div style="margin-bottom:0.5rem;display:flex;justify-content:space-between;align-items:center;">'
-      + '<span class="badge badge-terracotta">' + proj.badge + '</span>' + liveTag
-      + '</div>'
-      + '<h3 class="project-title"' + titleStyle + '>' + proj.title + '</h3>'
-      + '<p class="project-desc"' + subtitleStyle + '>' + proj.subtitle + '</p>'
-      + '<p class="project-desc"' + descStyle + '>' + descText + '</p>'
-      + '<div class="project-footer">'
-      + '<div class="tech-tags" style="margin:0;">' + proj.stack.slice(0, 3).map(function (s) { return '<span class="badge badge-stone">' + s + '</span>'; }).join('') + '</div>'
-      + '<span class="case-study-link">Case Study <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>'
-      + '</div>'
-      + '</div>'
-      + '</div>';
-  }).join('');
-}
-
-/* ===================== MENTORSHIP ===================== */
-function renderMentorship() {
-  var m = PORTFOLIO_DATA.mentorship;
-  var titleEl = document.getElementById('mentorshipTitle');
-  var bodyEl = document.getElementById('mentorshipBody');
-  var tagsEl = document.getElementById('mentorshipTags');
-  var futureEl = document.getElementById('futureProjectsContainer');
-
-  if (titleEl) titleEl.textContent = m.title;
-  if (bodyEl) bodyEl.textContent = m.body;
-  if (tagsEl) {
-    tagsEl.innerHTML = m.tags.map(function (t) { return '<span class="badge badge-stone">' + t + '</span>'; }).join(' ');
-  }
-  if (futureEl) {
-    futureEl.innerHTML = PORTFOLIO_DATA.futureProjects.map(function (fp) {
-      return '<div class="story-quote" style="margin-bottom:1.25rem;font-style:normal;">'
-        + '<strong style="color:var(--text-primary);display:block;margin-bottom:0.25rem;">' + fp.title + '</strong>'
-        + '<span style="color:var(--text-secondary);font-size:0.9rem;">' + fp.description + '</span>'
-        + '</div>';
-    }).join('');
-  }
-}
-
-/* ===================== GALLERY ===================== */
-function renderGallery() {
-  var container = document.getElementById('galleryGridContainer');
-  if (!container) return;
-
-  container.style.display = 'flex';
-  container.style.flexDirection = 'row';
-  container.style.overflowX = 'auto';
-  container.style.gap = '1.25rem';
-  container.style.paddingBottom = '1rem';
-  container.style.scrollSnapType = 'x mandatory';
-  container.style.WebkitOverflowScrolling = 'touch';
-
-  container.innerHTML = PORTFOLIO_DATA.gallery.map(function (item) {
-    var mediaHtml = item.type === 'video'
-      ? '<video autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;background:#000;"><source src="' + item.video + '" type="video/mp4"></video>'
-      : '<img src="' + item.image + '" alt="' + item.title + '" class="gallery-img">';
-
-    return '<div class="gallery-scroll-card" style="scroll-snap-align:start;flex:0 0 280px;width:280px;">'
-      + '<div class="gallery-media-frame">' + mediaHtml + '</div>'
-      + '<div class="project-content" style="padding:1rem 1rem 1.25rem;">'
-      + '<h4 style="font-size:1rem;margin-bottom:0.3rem;">' + item.title + '</h4>'
-      + '<p class="project-desc" style="margin-bottom:0;font-size:0.83rem;color:var(--text-primary);font-weight:500;line-height:1.45;">' + item.desc + '</p>'
-      + '</div></div>';
-  }).join('');
-
-  // Scroll hint: nudge right then snap back
-  setTimeout(function () {
-    container.scrollTo({ left: 80, behavior: 'smooth' });
-    setTimeout(function () {
-      container.scrollTo({ left: 0, behavior: 'smooth' });
-    }, 650);
-  }, 900);
-}
-
-/* ===================== ROUTING ===================== */
-function initRouting() {
-  window.addEventListener('hashchange', checkRoute);
-  checkRoute();
-}
-
-function checkRoute() {
-  var hash = window.location.hash;
-  if (hash.startsWith('#/projects/')) {
-    openCaseStudy(hash.replace('#/projects/', ''), false);
-  } else {
-    closeCaseStudy(false);
-  }
-}
-
-/* ===================== CASE STUDY DRAWER ===================== */
-function openCaseStudy(projectId, updateHash) {
-  if (updateHash === undefined) updateHash = true;
-  var proj = PORTFOLIO_DATA.projects.find(function (p) { return p.id === projectId; });
-  if (!proj) return;
-
-  if (updateHash) window.location.hash = '#/projects/' + projectId;
-
-  var drawerContent = document.getElementById('caseStudyDrawerContent');
-  var overlay = document.getElementById('modalOverlay');
-
-  if (drawerContent) {
-    if (proj.comingSoon) {
-      // Coming Soon drawer
-      drawerContent.innerHTML =
-        '<div class="case-study-header">'
-        + '<div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;margin-bottom:0.5rem;">'
-        + '<span class="badge badge-stone">' + proj.category + '</span>'
-        + '<span class="badge badge-terracotta">Coming Soon</span>'
-        + '</div>'
-        + '<h1 class="case-study-title">' + proj.title + '</h1>'
-        + '<p class="section-desc" style="margin-top:0.5rem;font-weight:600;color:var(--text-primary);">' + proj.subtitle + '</p>'
-        + '</div>'
-        + '<div style="text-align:center;padding:4rem 2rem;border:2px dashed var(--border-strong);border-radius:var(--radius-lg);margin-top:1.5rem;">'
-        + '<div style="font-size:3rem;margin-bottom:1rem;">\uD83D\uDEA7</div>'
-        + '<h3 style="font-size:1.6rem;margin-bottom:0.75rem;">Write-up in progress</h3>'
-        + '<p style="color:var(--text-secondary);max-width:480px;margin:0 auto 1.5rem;font-size:0.95rem;">This was built at Ford. I\'m currently documenting the architecture, design decisions, and outcomes \u2014 it\'ll be up here soon.</p>'
-        + '<div class="tech-tags" style="justify-content:center;">'
-        + proj.stack.map(function (s) { return '<span class="badge badge-stone">' + s + '</span>'; }).join('')
-        + '</div></div>';
-    } else {
-      // Full case study drawer
-      var metricsHtml = Object.entries(proj.metrics).map(function (entry) {
-        return '<div class="hero-stats-card" style="padding:1.25rem;">'
-          + '<span class="stat-number" style="font-size:1.4rem;">' + entry[1] + '</span>'
-          + '<span class="stat-label" style="text-transform:capitalize;">' + entry[0].replace(/([A-Z])/g, ' $1') + '</span>'
-          + '</div>';
-      }).join('');
-
-      var liveBadge = proj.liveLink
-        ? '<a href="' + proj.liveLink + '" target="_blank" class="badge badge-emerald" style="text-decoration:none;">View Live App \u2197</a>'
-        : '';
-
-      drawerContent.innerHTML =
-        '<div class="case-study-header">'
-        + '<div style="display:flex;align-items:center;gap:0.75rem;flex-wrap:wrap;margin-bottom:0.5rem;">'
-        + '<span class="badge badge-terracotta">' + proj.category + '</span>' + liveBadge
-        + '</div>'
-        + '<h1 class="case-study-title">' + proj.title + '</h1>'
-        + '<p class="section-desc" style="margin-top:0.5rem;font-weight:600;color:var(--text-primary);">' + proj.subtitle + '</p>'
-        + '<p class="section-desc" style="margin-top:0.5rem;font-style:italic;">"' + proj.resumeLine + '"</p>'
-        + '<div class="hero-meta" style="margin-top:1.25rem;">'
-        + proj.stack.map(function (s) { return '<span class="badge badge-stone">' + s + '</span>'; }).join('')
-        + '</div></div>'
-        + '<div class="stats-grid" style="margin-bottom:2rem;">' + metricsHtml + '</div>'
-        + '<div class="case-study-section"><h3 class="case-study-h3">Problem Statement</h3>'
-        + '<p class="project-desc" style="white-space:pre-line;">' + proj.problem + '</p></div>'
-        + '<div class="case-study-section"><h3 class="case-study-h3">' + (proj.architectureTitle || 'System Architecture') + '</h3>'
-        + '<div class="diagram-container"><pre><code>' + proj.architectureDiagram + '</code></pre></div></div>'
-        + '<div class="case-study-section"><h3 class="case-study-h3">Implementation Details</h3>'
-        + '<p class="project-desc" style="white-space:pre-line;">' + proj.solution + '</p></div>'
-        + '<div class="case-study-section"><h3 class="case-study-h3">Key Highlights</h3>'
-        + '<ul style="padding-left:1.25rem;color:var(--text-secondary);line-height:1.8;">'
-        + proj.outcomes.map(function (out) { return '<li>' + out + '</li>'; }).join('')
-        + '</ul></div>';
-    }
-  }
-
-  if (overlay) overlay.classList.add('active');
-  document.body.style.overflow = 'hidden';
-}
-
-function closeCaseStudy(updateHash) {
-  if (updateHash === undefined) updateHash = true;
-  var overlay = document.getElementById('modalOverlay');
-  if (overlay) overlay.classList.remove('active');
-  document.body.style.overflow = '';
-  if (updateHash && window.location.hash.startsWith('#/projects/')) {
-    window.location.hash = '';
-  }
+    .catch(function () {});
 }

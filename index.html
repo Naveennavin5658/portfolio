@@ -1,286 +1,250 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sai Naveen Srikaram | Backend Engineer | AWS, Cloud & DevOps</title>
-  <meta name="description" content="Backend Engineer at Ford transitioning to Cloud, DevOps, and SRE, with production AWS experience and strengths in Terraform and Docker. Learning Kubernetes.">
-  
-  <!-- Favicon & Styles -->
+  <meta name="theme-color" content="#121110">
+  <title>Sai Naveen Srikaram | Backend &amp; Platform Engineer</title>
+  <meta name="description" content="Sai Naveen Srikaram is a backend-focused software engineer with 4.5 years of experience in enterprise platforms, production systems, cloud modernisation, integrations, and applied AI exploration.">
+  <link rel="canonical" href="https://geeky-monk.vercel.app/">
   <link rel="stylesheet" href="styles.css">
-  
-  <!-- Open Graph -->
-  <meta property="og:title" content="Sai Naveen Srikaram | Backend Engineer | AWS, Cloud & DevOps">
-  <meta property="og:description" content="Backend Engineer at Ford transitioning to Cloud, DevOps, and SRE. Production AWS experience, Terraform, Docker, and currently learning Kubernetes.">
+  <meta property="og:title" content="Sai Naveen Srikaram | Backend &amp; Platform Engineer">
+  <meta property="og:description" content="Backend and platform engineering across enterprise systems, cloud modernisation, production reliability, and applied AI exploration.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://geeky-monk.vercel.app/">
 </head>
 <body>
-
-  <!-- Structural Header -->
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
-      <a href="#" class="brand-logo">
-        <img class="logo-icon" src="assets/IMG_20250114_204710975_HDR.jpg" alt="Naveen">
-        <div class="brand-info">
+      <a href="#top" class="brand-logo" aria-label="Geeky Monk, home">
+        <img class="logo-icon" src="assets/IMG_20250114_204710975_HDR.jpg" alt="">
+        <span class="brand-info">
           <span class="brand-name">Sai Naveen Srikaram</span>
-          <span class="brand-title">Backend · Cloud · DevOps</span>
-        </div>
+          <span class="brand-title">Backend &amp; Platform Engineer</span>
+        </span>
       </a>
 
-      <nav>
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
         <ul class="nav-links">
-          <li><a href="#venture" class="nav-link">About</a></li>
-          <li><a href="#skills" class="nav-link">Skills</a></li>
-          <li><a href="#expertise" class="nav-link">What I Build</a></li>
+          <li><a href="#engineering" class="nav-link">Engineering</a></li>
+          <li><a href="#skills" class="nav-link">Tools</a></li>
           <li><a href="#projects" class="nav-link">Projects</a></li>
-          <li><a href="#gallery" class="nav-link">Life & Media</a></li>
-          <li><a href="#mentorship" class="nav-link">Mentorship</a></li>
+          <li><a href="#mentorship" class="nav-link">Mentoring</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li class="nav-more">
+            <details>
+              <summary class="nav-link">More <span aria-hidden="true">⌄</span></summary>
+              <ul class="nav-more-menu">
+                <li><a href="#learning" class="nav-link">Learning &amp; exploration</a></li>
+                <li><a href="#gallery" class="nav-link">Beyond the code</a></li>
+              </ul>
+            </details>
+          </li>
         </ul>
       </nav>
 
-      <div style="display:flex; align-items:center; gap:1rem;">
-        <a href="https://www.revquix.com/u/sai_naveen" target="_blank" rel="noopener" class="badge badge-terracotta" style="text-decoration:none;">
-          RevQuix Mentor ↗
-        </a>
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark/Light Mode" title="Toggle Mode">
-          <!-- Icon injected by JS -->
+      <div class="header-actions">
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle site navigation" aria-controls="primaryNav" aria-expanded="false">
+          <span class="nav-toggle-label">Menu</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
         </button>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark or light mode" title="Toggle mode" type="button"></button>
       </div>
     </div>
   </header>
 
-  <!-- Founder & Engineering Introduction -->
-  <section class="hero-section founder-hero" id="venture">
-    <div class="container">
-      <div class="founder-hero-layout">
-        <div class="founder-hero-copy">
-          <div class="hero-meta">
-            <span class="badge badge-terracotta">Backend Engineer @ Ford</span>
-            <span class="badge badge-stone">Founder · Geeky Monks Solutions</span>
-          </div>
-
-          <h1 class="hero-headline" id="heroHeadline">
-            Backend engineer building deeper expertise in AWS, infrastructure as code, and reliable systems.
-          </h1>
-
-          <p class="hero-subhead" id="heroSubhead">
-            After four years building production software, I’m focusing on cloud infrastructure and service delivery. AWS is my strength; Terraform and Docker are core tools in my workflow, and I’m currently learning Kubernetes. I also founded Geeky Monks Solutions to build useful digital products.
-          </p>
-
-          <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary">
-              Explore Cloud & Systems Work
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-            </a>
-            <a href="https://geeky-monk-solutions.pages.dev/" target="_blank" rel="noopener" class="btn btn-terracotta">
-              Geeky Monks Solutions
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17 17 7M7 7h10v10"/></svg>
-            </a>
-          </div>
-        </div>
-
-        <aside class="founder-venture-panel" aria-label="Cloud engineering toolkit">
-          <div class="founder-brandline">
-            <img class="founder-avatar" src="assets/IMG_20250114_204710975_HDR.jpg" alt="Naveen smiling beside a dinosaur mural">
-            <div>
-              <span class="section-eyebrow">Cloud engineering toolkit</span>
-              <h2>Build. Provision. Operate.</h2>
+  <main>
+    <section class="hero-section founder-hero" id="top" aria-labelledby="heroHeadline">
+      <div class="container">
+        <div class="founder-hero-layout">
+          <div class="founder-hero-copy">
+            <div class="hero-meta">
+              <span class="badge badge-terracotta">Geeky Monk / Engineer</span>
+              <span class="badge badge-stone">Backend · Platform · Enterprise</span>
+            </div>
+            <h1 class="hero-headline" id="heroHeadline">Building Systems. Solving Problems. Exploring Intelligence.</h1>
+            <p class="hero-subhead" id="heroSubhead">I’m a backend-focused software engineer with 4.5 years of experience building enterprise software, engineering reliable backend systems and solving real-world operational problems. Currently exploring cloud-native engineering and Applied AI.</p>
+            <p class="hero-discipline">BACKEND ENGINEERING <span>/</span> ENTERPRISE SYSTEMS <span>/</span> CLOUD <span>/</span> APPLIED AI</p>
+            <div class="hero-actions">
+              <a href="#engineering" class="btn btn-primary">Explore Engineering Work <span aria-hidden="true">↘</span></a>
+              <a href="#projects" class="btn">View Personal Projects <span aria-hidden="true">↘</span></a>
+              <a href="https://www.linkedin.com/in/sai-naveen5659/" target="_blank" rel="noopener noreferrer" class="text-link">Connect on LinkedIn ↗</a>
             </div>
           </div>
-          <p class="founder-panel-intro">Production cloud experience, repeatable infrastructure, container-first delivery.</p>
-          <div class="hero-terminal" aria-label="Personal engineering snapshot">
-            <div class="hero-terminal-bar"><span>naveen@portfolio:~</span><span>STATUS</span></div>
-            <pre><code><span class="terminal-command">$ whoami</span>
-backend engineer · founder · cloud nerd
-<span class="terminal-command">$ learning</span>
-Kubernetes · GCP
+
+          <aside class="founder-venture-panel" aria-label="A quick engineering snapshot">
+            <div class="founder-brandline">
+              <img class="founder-avatar" src="assets/IMG_20250114_204710975_HDR.jpg" alt="Sai Naveen beside a dinosaur mural">
+              <div>
+                <span class="section-eyebrow">A curious systems person</span>
+                <h2>Build. Ship. Stay curious.</h2>
+              </div>
+            </div>
+            <p class="founder-panel-intro">A little structure, a lot of questions, and a healthy respect for production.</p>
+            <div class="hero-terminal" aria-label="Personal engineering snapshot">
+              <div class="hero-terminal-bar"><span>naveen@geeky-monk:~</span><span>README</span></div>
+              <pre><code><span class="terminal-command">$ whoami</span>
+backend &amp; platform engineer
+<span class="terminal-command">$ work_on</span>
+enterprise systems · integrations
+<span class="terminal-command">$ exploring</span>
+cloud-native · applied AI
 <span class="terminal-command">$ weekend</span>
 Velliangiri --annual</code></pre>
+            </div>
+          </aside>
+        </div>
+
+        <div class="founder-hero-footer">
+          <span class="section-eyebrow">A few useful coordinates</span>
+          <div class="stats-grid" id="heroStats" aria-label="Engineering experience highlights"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding engineering-section" id="engineering" aria-labelledby="engineeringTitle">
+      <div class="container">
+        <div class="section-header engineering-intro">
+          <span class="section-eyebrow">Production work · anonymised with care</span>
+          <h2 class="section-title" id="engineeringTitle">Engineering in the Real World</h2>
+          <p class="section-desc">Beyond tutorials and side projects — engineering problems, production systems and measurable outcomes.</p>
+          <p class="section-note">Professional experience, described without employer or internal system names.</p>
+        </div>
+        <div class="case-study-list" id="engineeringCases" aria-label="Selected engineering case studies"></div>
+      </div>
+    </section>
+
+    <section class="section-padding" id="skills" aria-labelledby="skillsTitle">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Technical toolkit · no fake percentages</span>
+          <h2 class="section-title" id="skillsTitle">Tools I Build With</h2>
+          <p class="section-desc">A backend and enterprise engineering foundation, practical production exposure, and a few areas I’m actively exploring. Group labels describe broad experience; individual learning tags call out current upskilling. Tool logos sit beside their names, while methods like REST and SQL use compact text marks.</p>
+        </div>
+        <div class="tool-groups" id="toolGroups"></div>
+      </div>
+    </section>
+
+    <section class="section-padding learning-section" id="learning" aria-labelledby="learningTitle">
+      <div class="container learning-layout">
+        <div>
+          <span class="section-eyebrow">Labs, notes &amp; unfinished tabs</span>
+          <h2 class="section-title" id="learningTitle">Learning, Building &amp; Exploring</h2>
+          <p class="section-desc">Personal learning and experiments that extend my production experience. This is an active roadmap, not a claim of professional specialisation.</p>
+          <div class="learning-topics" aria-label="Current learning topics">
+            <span class="badge badge-stone">Linux &amp; systems</span>
+            <span class="badge badge-stone">Docker &amp; containers</span>
+            <span class="badge badge-stone">Google Cloud Platform</span>
+            <span class="badge badge-stone">Kubernetes</span>
+            <span class="badge badge-stone">OpenShift</span>
+            <span class="badge badge-stone">Cloud infrastructure</span>
+            <span class="badge badge-stone">Terraform</span>
+            <span class="badge badge-stone">Monitoring &amp; observability</span>
+            <span class="badge badge-stone">CI/CD</span>
+            <span class="badge badge-stone">Cloud-native engineering</span>
+          </div>
+        </div>
+        <aside class="learning-queue" aria-labelledby="learningQueueTitle">
+          <span class="section-eyebrow">Personal lab queue</span>
+          <h3 id="learningQueueTitle">Next things to tinker with</h3>
+          <div id="futureProjectsContainer"></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-padding" id="projects" aria-labelledby="projectsTitle">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Independent · community · Geeky Monks</span>
+          <h2 class="section-title" id="projectsTitle">Personal Projects &amp; Collaborations</h2>
+          <p class="section-desc">Things I’ve built, explored or helped bring to life outside the anonymised production work above.</p>
+        </div>
+        <aside class="studio-note" aria-labelledby="studioTitle">
+          <div class="studio-note-copy">
+            <span class="section-eyebrow">Side quest · part-time build space</span>
+            <h3 id="studioTitle">Geeky Monk Solutions</h3>
+            <p>A little corner for practical digital ideas and collaborations. The point is to keep the curiosity of a side project, then give the useful ideas a working build and a place to live. The Arconeers collaboration is one example below.</p>
+            <a class="studio-link" href="https://geeky-monk-solutions.pages.dev/" target="_blank" rel="noopener noreferrer">Explore Geeky Monk Solutions ↗</a>
+          </div>
+          <div class="hero-terminal studio-terminal" aria-label="Geeky Monk Solutions side project snapshot">
+            <div class="hero-terminal-bar"><span>geeky-monk@after-hours:~</span><span>PART-TIME</span></div>
+            <pre><code><span class="terminal-command">$ intent</span>
+build useful digital ideas
+<span class="terminal-command">$ work_style</span>
+curious · hands-on · collaborative
+<span class="terminal-command">$ featured_here</span>
+Arconeers / AEC</code></pre>
+          </div>
+        </aside>
+        <div class="projects-grid" id="projectsGridContainer"></div>
+      </div>
+    </section>
+
+    <section class="section-padding mentorship-section" id="mentorship" aria-labelledby="mentorshipTitle">
+      <div class="container mentorship-layout">
+        <div class="mentorship-copy">
+          <span class="section-eyebrow">1-on-1 guidance · RevQuix</span>
+          <h2 class="section-title" id="mentorshipTitle">Mentorship on RevQuix</h2>
+          <p class="section-desc">From figuring out my first API routes to working on production systems, I enjoy helping developers untangle practical backend problems. On RevQuix, I mentor one-to-one on atomic operations, database indexing, caching strategies, API design, and taking a feature from problem to production.</p>
+          <a href="https://www.revquix.com/u/sai_naveen" target="_blank" rel="noopener noreferrer" class="btn btn-terracotta mentorship-link">Find me on RevQuix ↗</a>
+        </div>
+        <aside class="mentorship-aside" aria-label="Mentoring topics">
+          <span class="badge badge-terracotta">RevQuix Verified Mentor</span>
+          <h3>Good topics to get into the weeds with</h3>
+          <div class="tech-tags">
+            <span class="badge badge-stone">Atomic operations</span>
+            <span class="badge badge-stone">API design</span>
+            <span class="badge badge-stone">Caching</span>
+            <span class="badge badge-stone">Database indexing</span>
+            <span class="badge badge-stone">Feature ownership</span>
           </div>
         </aside>
       </div>
+    </section>
 
-      <div class="founder-hero-footer">
-        <span class="section-eyebrow">Engineering experience</span>
-        <div class="stats-grid" id="heroStats">
-          <!-- Injected by JS -->
+    <section class="section-padding" id="gallery" aria-labelledby="galleryTitle">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Life &amp; perspective</span>
+          <h2 class="section-title" id="galleryTitle">Beyond the Code</h2>
+          <p class="section-desc">What I do apart from code and coffee. This part is also kind of the point.</p>
         </div>
+        <div id="galleryGridContainer" aria-label="Personal photos and media"></div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section-padding" id="skills" aria-labelledby="skillsTitle">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-eyebrow">Tools & Technologies</span>
-        <h2 class="section-title" id="skillsTitle">Tools I build with</h2>
-        <p class="section-desc">
-          Production AWS experience, Terraform and Docker strengths, a broad application stack, and active upskilling in GCP and Kubernetes.
-        </p>
-      </div>
-
-      <div class="skill-carousel">
-        <div class="skill-carousel-toolbar">
-          <span class="skill-carousel-caption">AWS · Terraform · Docker · and the rest of my toolkit</span>
-          <button class="skill-carousel-toggle" id="skillPlaybackToggle" type="button" aria-label="Pause skills carousel" aria-pressed="true" title="Pause skills carousel">
-            <svg class="skill-pause-icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
-          </button>
-        </div>
-        <div class="skill-track" id="skillTrack" role="list" tabindex="0" aria-label="All technical skills"></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Technical Depth Matrix Section -->
-  <section class="section-padding" id="expertise">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-eyebrow">Production Engineering → Cloud & Reliability</span>
-        <h2 class="section-title">Technical Stack & What I Build</h2>
-        <p class="section-desc">
-          Four years of backend production engineering underpin my work with AWS, Terraform, and Docker. I’m now focusing that experience on infrastructure, delivery automation, and reliable operations.
-        </p>
-      </div>
-
-      <div class="tech-grid" id="techGridContainer">
-        <!-- Injected by JS -->
-      </div>
-    </div>
-  </section>
-
-  <!-- Flagship Builds Section -->
-  <section class="section-padding" id="projects">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-eyebrow">Production · Independent · Community · Geeky Monks</span>
-        <h2 class="section-title">Engineering Work & Collaborations</h2>
-        <p class="section-desc">
-          Production experience is anonymized; prototypes, community builds, and Geeky Monks collaborations are labeled clearly.
-        </p>
-      </div>
-
-      <div class="projects-grid" id="projectsGridContainer">
-        <!-- Injected by JS -->
-      </div>
-    </div>
-  </section>
-
-  <!-- Mentorship & Future Section -->
-  <section class="section-padding" id="mentorship">
-    <div class="container">
-      <div class="hero-grid">
-        <div class="tech-card">
-          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.5rem;">
-            <span class="section-eyebrow" style="margin:0;">1-on-1 Guidance</span>
-            <span class="badge badge-terracotta">RevQuix Verified</span>
+    <section class="section-padding contact-section" id="contact" aria-labelledby="contactTitle">
+      <div class="container">
+        <div class="hero-stats-card contact-card">
+          <span class="section-eyebrow">Transmit a signal</span>
+          <h2 class="section-title" id="contactTitle">Have an interesting engineering problem, an idea worth building or a conversation about technology?</h2>
+          <p class="section-desc">I’m always glad to meet curious people and talk about backend systems, production engineering, or what AI can do when it gets useful tools.</p>
+          <div class="contact-actions">
+            <a href="mailto:naveennavin5659@gmail.com" class="btn btn-primary">Email Naveen · naveennavin5659@gmail.com ↗</a>
+            <a href="https://www.linkedin.com/in/sai-naveen5659/" target="_blank" rel="noopener noreferrer" class="btn btn-terracotta">LinkedIn ↗</a>
+            <a href="https://github.com/Naveennavin5658" target="_blank" rel="noopener noreferrer" class="btn">GitHub ↗</a>
           </div>
-          <h3 class="section-title" id="mentorshipTitle" style="font-size:1.8rem; margin-bottom:1rem;">Mentorship on RevQuix</h3>
-          <p class="project-desc" id="mentorshipBody">
-            Having gone from struggling with basic API routes to shipping production services at Ford, I informally mentor junior developers on practical software engineering — teaching atomic operations, database indexing, caching strategies, and how to take ownership of features from start to finish.
-          </p>
-          <div style="margin-top: 1.5rem;" id="mentorshipTags">
-            <!-- Injected by JS -->
-          </div>
-
-          <div style="margin-top: 1.75rem;">
-            <a href="https://www.revquix.com/u/sai_naveen" target="_blank" rel="noopener" class="btn btn-terracotta">
-              Book a Mentorship Session on RevQuix ↗
-            </a>
-          </div>
-        </div>
-
-        <div class="tech-card">
-          <span class="section-eyebrow">Roadmap</span>
-          <h3 class="section-title" style="font-size:1.8rem; margin-bottom:1rem;">In Progress</h3>
-          <div id="futureProjectsContainer">
-            <!-- Injected by JS -->
-          </div>
+          <p class="contact-location">Sai Naveen Srikaram · Geeky Monk · Tanuku, Andhra Pradesh, India</p>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- Life & Media Gallery Section -->
-  <section class="section-padding" id="gallery">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-eyebrow">Life & Perspective</span>
-        <h2 class="section-title">Beyond The Code</h2>
-        <p class="section-desc">
-          What I do apart from code and coffee
-        </p>
-      </div>
-
-      <div id="galleryGridContainer">
-        <!-- Injected by JS -->
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact & Reach Out Section -->
-  <section class="section-padding" id="contact" style="border-bottom:none;">
-    <div class="container">
-      <div class="hero-stats-card" style="text-align: center; padding: 3.5rem 2rem;">
-        <span class="section-eyebrow">Get In Touch</span>
-        <h2 class="section-title" style="margin: 0.5rem 0 0.5rem;">Let's Connect & Collaborate</h2>
-        <p class="section-desc" style="margin: 0 auto 2rem; max-width: 600px;">
-          I’m transitioning from Backend engineering into <strong>AWS, Cloud, DevOps, and SRE roles</strong>. I’m open to opportunities where production engineering experience and cloud infrastructure come together.
-        </p>
-
-        <div style="display:flex; justify-content:center; gap:1rem; flex-wrap:wrap;">
-          <a href="mailto:naveennavin5659@gmail.com" class="btn btn-primary">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            naveennavin5659@gmail.com
-          </a>
-          <a href="https://www.revquix.com/u/sai_naveen" target="_blank" rel="noopener" class="btn btn-terracotta">
-            RevQuix Profile ↗
-          </a>
-          <a href="https://github.com/Naveennavin5658" target="_blank" rel="noopener" class="btn">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            GitHub
-          </a>
-          <a href="https://www.linkedin.com/in/sai-naveen5659/" target="_blank" rel="noopener" class="btn">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-            LinkedIn
-          </a>
-        </div>
-
-        <p style="margin-top: 1.5rem; font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-tertiary);">
-          Based in Tanuku, Andhra Pradesh, India
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Multi-Page Case Study Drawer Modal -->
-  <div class="modal-overlay" id="modalOverlay" onclick="if(event.target===this) closeCaseStudy();">
-    <div class="modal-drawer">
-      <button class="drawer-close-btn" onclick="closeCaseStudy()" aria-label="Close case study modal">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  <div class="modal-overlay" id="modalOverlay" aria-hidden="true" inert>
+    <section class="modal-drawer" role="dialog" aria-modal="true" aria-labelledby="caseStudyTitle" tabindex="-1">
+      <button class="drawer-close-btn" id="drawerClose" type="button" aria-label="Close case study">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
       </button>
-      <div id="caseStudyDrawerContent">
-        <!-- Injected by JS on project select -->
-      </div>
-    </div>
+      <div id="caseStudyDrawerContent"></div>
+    </section>
   </div>
 
-  <!-- Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-copy">
-        © 2026 Sai Naveen Srikaram. Backend Engineer @ Ford • Cloud, DevOps & SRE transition.
-      </div>
-      <div class="social-links">
-        <a href="https://www.revquix.com/u/sai_naveen" target="_blank" rel="noopener" class="social-icon" title="RevQuix Profile">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-        </a>
-        <a href="https://github.com" target="_blank" rel="noopener" class="social-icon" title="GitHub">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-        </a>
-        <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-icon" title="LinkedIn">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-        </a>
+      <p class="footer-copy">© 2026 Sai Naveen Srikaram · Geeky Monk · Built with curiosity and a suspicious number of browser tabs.</p>
+      <div class="social-links" aria-label="Professional links">
+        <a href="https://www.linkedin.com/in/sai-naveen5659/" target="_blank" rel="noopener noreferrer" class="social-icon" title="LinkedIn" aria-label="LinkedIn">in</a>
+        <a href="https://github.com/Naveennavin5658" target="_blank" rel="noopener noreferrer" class="social-icon" title="GitHub" aria-label="GitHub">gh</a>
       </div>
     </div>
     <div class="container">
@@ -292,9 +256,7 @@ Velliangiri --annual</code></pre>
   </footer>
 
   <script>
-    window.va = window.va || function () {
-      (window.vaq = window.vaq || []).push(arguments);
-    };
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
   </script>
   <script defer src="/_vercel/insights/script.js"></script>
   <script src="app.js"></script>
